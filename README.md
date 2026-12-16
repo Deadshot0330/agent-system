@@ -3,6 +3,7 @@
 Private backup and version history for Sybil's agent system: custom skills, working rules, delegation wrapper, and generalized install packages. Staged 2026-12-16.
 
 ## Layout
+install/ is the Tac-ready consumption layer; skills/, rules/, scripts/, and docs/ are Jesse live reference snapshots (adapt, do not blind-copy).
 
 ```
 agent-system/
@@ -18,7 +19,7 @@ agent-system/
 
 agent_output_review, automation_guard, gemini_delegation, hands_off_approval_preflight, memory_rules_audit, project_goal_setup, shareable_ranking_pages, shareable_skill_packaging, side_chat_handoff, swarm, ui_toolkit.
 
-## Restore steps
+## Restore steps (Jesse / Sybil only)
 
 1. Copy `skills/*` to `~/workspace/custom-skills/` in the Muse VM.
 2. Copy `rules/AGENTS.md` to `~/AGENTS.md` (review first — rules are personal).
@@ -47,7 +48,7 @@ Skill/rule edits in Muse get mirrored here as commits. Message: what changed + w
 1. Jesse invites Tac as collaborator.
 2. Tac creates a private fork; Oni works in the fork only.
 3. Jesse owns upstream `main`; Tac/Oni never push upstream, never edit pulled files in place — copy/override locally.
-4. Pull upstream updates when wanted; check CHANGELOG on breaking install/wrapper/protocol changes.
+4. Pull upstream updates when wanted; check CHANGELOG.md (when present) on breaking install/wrapper/protocol changes.
 
 ## Tac App scoping (technical boundary)
 - Tac: GitHub App for Oni = Only select repositories -> Tac fork only. Never All repositories, never Deadshot0330/agent-system.
