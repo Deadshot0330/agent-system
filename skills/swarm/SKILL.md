@@ -24,7 +24,7 @@ Parallel Muse subagents, coordinated by Muse (Sybil). Designed with Jesse and Ge
 - **1 (no swarm):** sequential or small task — say so and just do it.
 - **2–3:** few independent angles, or Lens mode decision stress-test.
 - **4:** narrow audits with few distinct tracks.
-- **6 (default Split size, calibrated 2026-12-15):** research/audit with distinct tracks; sweet spot for most real work.
+- **6 (provisional default Split size, 2026-12-16 Neon review):** size to independent facets first (typically 4–6) — never pad a 3–4 facet task up to 6. 6 is modal habit that hasn't failed, not a proven optimum vs 4; useful/total log data will settle it.
 - **8:** wide research only, many independent tracks, synthesis is a report.
 - **9+:** only truly independent numerous tracks; confirm with Jesse first, say why. Handle ad hoc (e.g. two waves of 6); no sub-coordinators until a task actually needs them.
 
@@ -41,12 +41,12 @@ Parallel Muse subagents, coordinated by Muse (Sybil). Designed with Jesse and Ge
 
 Subagents never spawn their own `agy` calls (quota bursts, scratch collisions, effort discipline). Coordinator picks one pattern:
 
-1. **Gemini as one track:** N-1 Muse subagents + 1 Gemini delegation. Gemini track gets a longer patience window (agy runs 1–3+ min vs ~30s Muse tracks) — never close it as a straggler on Muse timing; synthesize Muse tracks first, fold Gemini in when it lands.
-2. **Gemini first, swarm second:** Gemini broad research, findings distributed into subagent briefs as shared ground truth.
+1. **Gemini as one track:** N-1 Muse subagents + 1 Gemini delegation. Patience window scales with the ask: a fast sanity-check track can land in ~12s; heavy crosscheck/deep-research runs ~200s+. Never close it as a straggler on Muse timing; synthesize Muse tracks first, fold Gemini in when it lands. Don't under-use cheap fast tracks by assuming every Gemini call costs 3–4 minutes.
+2. **Gemini first, swarm second (Pattern 2, on trial 2026-12-16):** for ambiguous/unfamiliar research where the right tracks aren't known yet — Gemini fast framing (taxonomy, top unknowns, 4–6 hypotheses), then Muse Split fans out on those tracks. Two deliberate trials; keep only if framing changes ≥2 tracks or prevents a framing trap, else drop the pattern. Log the verdict per trial.
 3. **Swarm first, Gemini verifier:** Gemini adversarially reviews synthesis, single-pass — flags holes, coordinator resolves or surfaces; no automatic second swarm.
 
 Subagents flag Gemini-shaped gaps in their unknowns line; coordinator decides if it earns a delegation. Gemini swarm (Antigravity) only when Jesse names it or approves a proposal.
 
 ## Run log
 
-One line per run in `~/workspace/logs/swarm-log.md` (separate from the Gemini delegation log): date | task slug (mandatory) | mode | tracks useful/total (e.g. 4/6) | contradictions 1-line | Gemini pattern | usage delta | wall time | ROI tag (used/partial/discarded + delta). Usage delta closed before the synthesis message goes out — no TBD/see-report placeholders ever — write log line once after usage check, or log unmeasured; if genuinely unmeasurable, log before/after percentages as an upper bound. Calibrated at 11 runs 2026-12-15 (10/11 real delta); Tac gate met but packaging held at Jesse's direction.
+One line per run in `~/workspace/logs/swarm-log.md` (separate from the Gemini delegation log): date | task slug (mandatory) | mode | tracks useful/total (e.g. 4/6) | contradictions 1-line | Gemini pattern | usage delta | wall time | ROI tag (used/partial/discarded + delta). Usage delta closed before the synthesis message goes out — no TBD/see-report placeholders ever — write log line once after usage check, or log unmeasured; if genuinely unmeasurable, log before/after percentages as an upper bound. Calibrated at 11 runs 2026-12-15 (10/11 real delta); Neon tweak 2026-12-16 added useful/total + placeholder ban. Next review: after 3–5 more Split runs with closed usage, check for dead weight at 6 vs 4 and Pattern 2 trial results.
