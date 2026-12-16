@@ -42,3 +42,9 @@ Tac/Oni: pull skills/install, adapt locally. No live coupling to Jesse/Sybil mem
 
 ## Commit convention
 Skill/rule edits in Muse get mirrored here as commits. Message: what changed + why, one line.
+
+## Tac / Oni setup
+1. Jesse invites Tac as collaborator.
+2. Tac creates a private fork; Oni works in the fork only.
+3. Jesse owns upstream `main`; Tac/Oni never push upstream, never edit pulled files in place — copy/override locally.
+4. Pull upstream updates when wanted; check CHANGELOG on breaking install/wrapper/protocol changes.
