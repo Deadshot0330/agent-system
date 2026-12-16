@@ -36,3 +36,9 @@ agent_output_review, automation_guard, gemini_delegation, hands_off_approval_pre
 ## Workflow
 
 Skill/rule edits land as commits with descriptive messages. Roll back via git history if a change breaks routing. Review diffs before pushing — this repo is private, but treat contents as shareable-with-care.
+
+## Sharing boundary
+Tac/Oni: pull skills/install, adapt locally. No live coupling to Jesse/Sybil memory or rules. Jesse's setup is primary; generalization is a byproduct, not a design constraint.
+
+## Commit convention
+Skill/rule edits in Muse get mirrored here as commits. Message: what changed + why, one line.
