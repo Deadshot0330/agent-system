@@ -1,0 +1,5 @@
+name: shareable_skill_packaging
+title: Shareable Skill Packaging
+description: Package one of Jesse's skills or skill/rule hybrids as a generalized install file another person's Muse can install, with a recipient-sent request message and read-back verification.
+category: Work and knowledge
+include_in_prompt: true

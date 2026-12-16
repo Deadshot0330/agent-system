@@ -1,0 +1,5 @@
+name: swarm
+title: Swarm
+description: Run parallel Muse subagents coordinated by Muse when Jesse types /swarm or says swarm this, with sizing rubric, Split/Lens modes, output contract, and usage logging.
+category: Work and knowledge
+include_in_prompt: true

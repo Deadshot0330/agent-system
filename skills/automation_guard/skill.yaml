@@ -1,0 +1,5 @@
+name: automation_guard
+title: Automation Guard
+description: Set up recurring automations efficiently with a purpose, cheapest mechanism, cost estimate, stop condition, and expiry, then keep them in a registry reconciled against the real scheduled jobs.
+category: Work and knowledge
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: agent_output_review
+title: Agent Output Review
+description: Review output Jesse pastes from another agent, separating sourced facts from estimates and projections, checking decisive claims, and flagging contradictions or unconfirmed points before acting on it.
+category: Work and knowledge
+include_in_prompt: true

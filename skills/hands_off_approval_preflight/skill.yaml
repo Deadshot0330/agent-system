@@ -1,0 +1,26 @@
+name: hands_off_approval_preflight
+title: Hands-Off Approval Preflight
+description: Verify the real approval path before promising unattended replies or actions, so standing permission, channel routing, and any required approval taps are settled before setup scales.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:07b15206-fe11-4a37-aa66-5aa38cd1f37c
+  - message:09359f50-41d9-47c1-b408-2e739cb00d67
+  - message:25dcfa31-c05f-4a9b-90f7-9e6caca9b212
+  - message:c4594f22-e698-4b09-a48c-c854191cd3b5
+  - message:assistant-msg-01a26f2c-08c3-73bb-b5a6-c6aef6b2e6e9
+  - message:322ba1db-7e75-4633-89ee-571056d727a2
+  - message:acae06a8-f725-4153-a08e-3aa688307d96
+  - message:3820a618-a6c2-4b3f-b63e-4cd9d3380176
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every setup that promises unattended replies or actions states the verified approval behavior of the exact outbound route before scaling, with zero surprise approval cards the user objects to, zero private messages answered on a shared channel, and zero setups abandoned over approval friction. If no such setup occurs, the result is insufficient evidence rather than success.
+    window_days: 21
+  needs_review: false
+  rationale: In the evidence window the user repeatedly expected verified-address replies and standing permission to avoid Allow taps (message:07b15206-fe11-4a37-aa66-5aa38cd1f37c, message:09359f50-41d9-47c1-b408-2e739cb00d67, message:25dcfa31-c05f-4a9b-90f7-9e6caca9b212), yet an approval card still appeared after he had approved automatic replies (message:c4594f22-e698-4b09-a48c-c854191cd3b5) and the assistant conceded the runtime safeguard could not be switched off from its side (message:assistant-msg-01a26f2c-08c3-73bb-b5a6-c6aef6b2e6e9). Duplicate boards also caused wrong-channel and private-versus-shared routing corrections (message:322ba1db-7e75-4633-89ee-571056d727a2, message:acae06a8-f725-4153-a08e-3aa688307d96), and the user then removed the whole setup and asked for its rules to be reverted (message:3820a618-a6c2-4b3f-b63e-4cd9d3380176), so no service-specific guidance is proposed. The existing automation_guard skill covers cost, expiry, registry, and verifying the first run, and the messaging skill notes unattended sends depend on the connector, but neither separates inbound trigger permission from outbound approval, requires proving the exact route before scaling, or covers canonical-channel routing. This narrow skill fills that gap by changing route choice, preflight, and expectation-setting only. It never promises to override runtime approval. Cron runs all succeeded in the window, the one managed skill shareable_ranking_pages is still inside its measurement window until 2026-12-22, and the tool failures carry no detail showing a single recurring mechanism, so no other proposal is made.
+  review_after: 2027-01-03T16:56:17.607449+00:00
+  reviewed_at: 2026-12-13T16:56:17.607449+00:00
+  run_id: sirun_32849f57ce90403697f40db9a4449861

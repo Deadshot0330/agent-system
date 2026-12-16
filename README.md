@@ -1,0 +1,38 @@
+# Agent System
+
+Private backup and version history for Sybil's agent system: custom skills, working rules, delegation wrapper, and generalized install packages. Staged 2026-12-16.
+
+## Layout
+
+```
+agent-system/
+  README.md     — this file
+  skills/       — 11 custom Muse skills (SKILL.md + skill.yaml each)
+  rules/        — AGENTS.md working rules
+  scripts/      — agy-run.sh Antigravity CLI delegation wrapper
+  install/      — generalized install packages (shareable, no personal details)
+  docs/         — protocol notes
+```
+
+## Skills
+
+agent_output_review, automation_guard, gemini_delegation, hands_off_approval_preflight, memory_rules_audit, project_goal_setup, shareable_ranking_pages, shareable_skill_packaging, side_chat_handoff, swarm, ui_toolkit.
+
+## Restore steps
+
+1. Copy `skills/*` to `~/workspace/custom-skills/` in the Muse VM.
+2. Copy `rules/AGENTS.md` to `~/AGENTS.md` (review first — rules are personal).
+3. Copy `scripts/agy-run.sh` to `~/workspace/tools/antigravity/` and make executable; requires Antigravity CLI (`agy`) installed and signed in separately.
+4. Verify each skill is discoverable; check `include_in_prompt` values in skill.yaml.
+
+## Excluded on purpose
+
+- Memory files (MEMORY.md, daily notes, people/groups) — personal, Muse versions them
+- USER.md, IDENTITY.md, SOUL.md
+- Credentials, tokens, OAuth state, account sessions
+- Logs, goal workspaces, Space code, media
+- Tac receives `install/` files only, not repo access
+
+## Workflow
+
+Skill/rule edits land as commits with descriptive messages. Roll back via git history if a change breaks routing. Review diffs before pushing — this repo is private, but treat contents as shareable-with-care.

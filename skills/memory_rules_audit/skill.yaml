@@ -1,0 +1,5 @@
+name: memory_rules_audit
+title: Memory & Rules Audit
+description: Audit Jesse's memory, rules, profile, and custom skills for bloat, stale or contradictory entries, and duplication, then propose fixes for his approval before changing anything.
+category: Work and knowledge
+include_in_prompt: false
