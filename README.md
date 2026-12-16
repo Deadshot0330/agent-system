@@ -48,3 +48,8 @@ Skill/rule edits in Muse get mirrored here as commits. Message: what changed + w
 2. Tac creates a private fork; Oni works in the fork only.
 3. Jesse owns upstream `main`; Tac/Oni never push upstream, never edit pulled files in place — copy/override locally.
 4. Pull upstream updates when wanted; check CHANGELOG on breaking install/wrapper/protocol changes.
+
+## Tac App scoping (technical boundary)
+- Tac: GitHub App for Oni = Only select repositories -> Tac fork only. Never All repositories, never Deadshot0330/agent-system.
+- Pull updates via GitHub Sync fork button. Fork main = read-only mirror; Oni copies/adapts into local Muse skills, never edits tracked files in fork main.
+- Jesse-only backlogs stay out of agent-system Issues.
