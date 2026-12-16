@@ -32,7 +32,6 @@ agent_output_review, automation_guard, gemini_delegation, hands_off_approval_pre
 - USER.md, IDENTITY.md, SOUL.md
 - Credentials, tokens, OAuth state, account sessions
 - Logs, goal workspaces, Space code, media
-- Tac receives `install/` files only, not repo access
 
 ## Workflow
 
