@@ -1,0 +1,20 @@
+name: live_market_budgeting
+title: Live Market Budgeting
+description: Price a multi-item buy list against verified holdings in a live player or resale market, converting every currency and checking selectable listings before recommending what to buy or defer.
+category: Shopping
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:0ee65162-d661-4ea6-a699-de089be724e8
+  - message:assistant-msg-01a281c3-4c5b-7f8a-a953-6ca10e24ba71
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every live-market buy or defer recommendation states verified holdings, converted prices from currently selectable listings for the exact variant, and a recomputed remaining budget, with zero user-caught holdings misreads, unconverted-currency traps, or buy and defer calls reversed by a live price the estimate missed. If no such session occurs, the result is insufficient evidence rather than success.
+    window_days: 21
+  needs_review: false
+  rationale: 'In one Dec 16 evening shopping session the same budgeting failure recurred four times. Holdings were misread from stash icons and declared plenty for a roughly 175-unit buy list until the user corrected the count to 31 plus 1 (message:0ee65162-d661-4ea6-a699-de089be724e8, conceded in message:assistant-msg-01a281c3-4c5b-7f8a-a953-6ca10e24ba71). Buy and defer calls then rested on stale average prices that live listings reversed, deferring an item estimated near 100 that was live near 8 and underpricing others. Listings priced in an alternate currency were treated as cheap until the user caught that one unit of it converted to about 25 base units, which also invalidated a pair estimate. The shopping, marketplaces, and live_page_checks skills cover retailer products, resale safety, and single product page checks, but none covers verified holdings, multi-currency conversion, or variant-filtered live floors for a buy list. This skill fills that gap.'
+  review_after: 2027-01-07T05:02:00+00:00
+  reviewed_at: 2026-12-17T05:02:00+00:00
+  run_id: sirun_2026-12-17_skill_improvement
