@@ -8,9 +8,8 @@ Use only when CLI/local files, Cloud Browser, and Brave Extension cannot do it: 
 ## Monitor map (verified 2026-12-17, all scale 1.0, no mixed DPI)
 - 1 Left portrait 1080x1920, bounds x -1080..0, y -402..1518
 - 2 Main 2560x1440 170Hz, x 0..2560, y 0..1440 (work area to 1392)
-- 3 Top 1920x1080, x 348..2268, y -1080..0
+- 3 Top 1920x1080, x 348..2268, y -1080..0 — Gemini/Neon home
 - 4 Right portrait 1080x1920, x 2560..3640, y -556..1364 — Brave guide/trade home
-Jesse preference (2026-12-17): Muse desktop app and Gemini desktop app open smaller on main monitor, not top. Do not move them to top monitor unless Jesse asks.
 Window frames are physical pixels, origin main top-left. set_window_frame must lie on one monitor. Personal coordinates stay in skills/, never install/.
 
 ## Workflows v1
