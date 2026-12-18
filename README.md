@@ -1,16 +1,14 @@
 # Agent System
 
-Custom Muse skills, working rules, delegation scripts, and generalized install packages powering Sybil's workspace.
+Custom Muse skills, working rules, and install packages for Sybil, Jesse's Muse agent. 13 skills (9 always-on listings, 4 on-demand), indexed in [`CATALOG.json`](CATALOG.json) for agents and humans alike.
 
-Every skill uses a clean `SKILL.md` + `skill.yaml` layout, separates reusable workflows from personal machine state, and is indexed in [`CATALOG.json`](CATALOG.json) so both humans and AI agents can browse without opening every folder.
+**Agents:** read [`CATALOG.json`](CATALOG.json) first, then [`AGENTS.md`](AGENTS.md). Load only the `SKILL.md` you need.
 
 ---
 
-## Quick Start (For Friends)
+## Quick Start
 
-Point your Muse at this repo — no fork needed. It reads the catalog, follows the Consumption Fence, and adapts skills locally in your workspace.
-
-### Paste the onboarding prompt to your Muse
+Point your Muse at this repo. No fork, no clone — it reads the catalog, follows the Consumption Fence, and adapts skills into your workspace.
 
 ```text
 Train from https://github.com/Deadshot0330/agent-system — read CATALOG.json and README.md first, and note the commit SHA you read. Follow the Consumption Fence strictly:
@@ -20,21 +18,15 @@ Train from https://github.com/Deadshot0330/agent-system — read CATALOG.json an
 Check CHANGELOG.md for breaking changes since the SHA I last trained from. Summarize what you recommend installing first and wait for my approval before saving anything.
 ```
 
-## For AI Agents Browsing This Repo
-
-Read [`CATALOG.json`](CATALOG.json) first for a single-file machine-readable index of all categories, skill descriptions, Consumption Fence tiers, prompt flags, and install packages. See [`AGENTS.md`](AGENTS.md) for repo navigation and catalog update rules.
-
 ---
 
 ## Consumption Fence
 
-`install/` is the ready-to-use consumption layer; `skills/`, `rules/`, `scripts/`, and `docs/` are Jesse's live reference snapshots.
-
-| Tier | Scope | Rule for Friends' Agents |
+| Tier | Scope | Rule |
 |---|---|---|
-| **Tier 1 — Install-Ready** | [`install/`](install/) (3 packages) | Install using each file's built-in prompt, check prerequisites, and preserve local deviations. |
-| **Tier 2 — Adapt-Only** | General skills in [`skills/`](skills/) | Read and adapt to your own setup, names, and tools. Never blind-copy. |
-| **Tier 3 — Template-Only** | [`rules/workspace-rules.md`](rules/workspace-rules.md), [`docs/protocols.md`](docs/protocols.md), and personal skills | Mine patterns only. Do not install as-is (contains personal rules, workflows, or monitor coordinates). |
+| **1 — Install-Ready** | [`install/`](install/) (3 packages) | Install via each file's prompt; check prerequisites; preserve local deviations. |
+| **2 — Adapt-Only** | General skills in [`skills/`](skills/) | Adapt to your setup, names, and tools. Never blind-copy. |
+| **3 — Template-Only** | [`rules/workspace-rules.md`](rules/workspace-rules.md), [`docs/protocols.md`](docs/protocols.md), personal skills | Mine patterns only. Do not install as-is. |
 
 ---
 
@@ -81,50 +73,41 @@ _Personal market-budgeting workflow for pricing buy lists against verified holdi
 ## Repository Structure
 
 ```text
-AGENTS.md          # Repo guide for AI agents
-CATALOG.json       # Generated skill index
-README.md          # Human catalog (auto-synced tables)
-.gitignore
-docs/              # Protocol notes (Tier 3)
-install/           # Install packages (Tier 1)
+AGENTS.md            # Repo guide for AI agents
+CATALOG.json         # Generated skill index
+CHANGELOG.md         # Breaking changes for training agents
+LICENSE              # MIT
+README.md            # This catalog (tables auto-synced)
+docs/                # Protocol notes (Tier 3)
+install/             # Install packages (Tier 1)
 rules/
-  workspace-rules.md  # Jesse's workspace rules (Tier 3)
+  workspace-rules.md # Jesse's workspace rules (Tier 3)
 scripts/
-  agy-run.sh       # Antigravity delegation wrapper
-  build_catalog.py # Validate, leak-scan, sync catalog
+  agy-run.sh         # Antigravity delegation wrapper
+  build_catalog.py   # Validate, leak-scan, sync catalog
 skills/
   <skill_slug>/
-    SKILL.md       # Workflow, guardrails, verification
-    skill.yaml     # Metadata + prompt-loading flag
-    references/    # Optional just-in-time deep dives
+    SKILL.md         # Workflow, guardrails, verification
+    skill.yaml       # Metadata + prompt-loading flag
+    references/      # Optional just-in-time deep dives
 ```
 
-### Excluded on Purpose
-
-- Personal memory files (`MEMORY.md`, daily notes, people/groups)
-- Identity and persona files (`USER.md`, `IDENTITY.md`, `SOUL.md`)
-- Credentials, API tokens, OAuth state, and account sessions
-- Run logs, goal workspaces, Space code, media, and Jesse-only GitHub Issues
+Not included: memory/identity files, credentials or sessions, logs, Space code, media.
 
 ---
 
-## Maintaining This Repo (Jesse / Sybil)
+## Maintaining (Jesse / Sybil)
 
-Edits land and verify in Jesse's live Muse workspace first, then mirror here as concise one-line commits describing what changed and why. Jesse's setup stays primary; generalization for friends is a byproduct rather than a constraint.
-
-After adding or editing a skill, regenerate the catalog and run the built-in checks:
+Live workspace first, verified, then mirrored here. After skill edits:
 
 ```bash
-python3 scripts/build_catalog.py
+python3 scripts/build_catalog.py   # validate + leak-scan + regenerate catalog
 ```
 
-Pass `--snapshot-out <path>` to also refresh the local Muse Space dashboard snapshot. See [`AGENTS.md`](AGENTS.md) for full authoring and validation conventions.
+Conventions: [`AGENTS.md`](AGENTS.md). Breaking changes: [`CHANGELOG.md`](CHANGELOG.md).
+
+Restore: copy `skills/*` to `~/workspace/custom-skills/`, `rules/workspace-rules.md` to `~/AGENTS.md` (review first), `scripts/agy-run.sh` to `~/workspace/tools/antigravity/` (executable; `agy` signed in separately). Verify discoverability and `include_in_prompt` flags.
 
 ---
 
-## Restore Steps (Jesse / Sybil Only)
-
-1. Copy `skills/*` into `~/workspace/custom-skills/` in the Muse VM.
-2. Review `rules/workspace-rules.md` and copy it to `~/AGENTS.md`.
-3. Copy `scripts/agy-run.sh` to `~/workspace/tools/antigravity/` and mark it executable (`agy` CLI must be installed and signed in separately).
-4. Verify every skill is discoverable and confirm `include_in_prompt` flags in each `skill.yaml`.
+MIT © Jesse Hoskins. Adapt freely; attribution appreciated.
