@@ -1,3 +1,8 @@
+---
+name: agent_output_review
+description: "Review another agent's output for verified facts, gaps, and a clear verdict"
+---
+
 # Agent Output Review
 
 Use when Jesse pastes or relays output from another agent — a Grok Bot, Gemini, another Muse, or a specialist bot such as Exile — and wants a second opinion, a check, or help deciding what to do with it.

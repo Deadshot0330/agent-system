@@ -1,3 +1,8 @@
+---
+name: project_goal_setup
+description: "Choose between a project goal and a side chat, then set up the approved option"
+---
+
 # Project Goal Setup
 
 Use with the standing rule in `~/AGENTS.md`. This skill is separate from `side_chat_handoff`: a side chat is a conversation home for a recurring topic; a goal is an outcome ledger for a long-form project. A project can earn either, both, or neither.

@@ -1,3 +1,8 @@
+---
+name: gemini_delegation
+description: "Delegate tasks to Gemini via Antigravity CLI with quota and review gates"
+---
+
 # Gemini Delegation
 
 Use when Jesse asks to leverage Gemini, or a bounded research task/second opinion would clearly benefit from Gemini through Antigravity CLI. Muse is primary organizer: frame, run, review output, report verdict. Static env/account/CLI state: `references/env-and-cli.md` — read it when invocation details are in question.

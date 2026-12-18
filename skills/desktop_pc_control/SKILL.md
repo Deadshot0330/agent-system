@@ -1,3 +1,8 @@
+---
+name: desktop_pc_control
+description: "Control Jesse's Windows PC for native apps, monitor layouts, and canvas UIs"
+---
+
 # Desktop PC Control
 
 Drive the user's Windows PC via Muse desktop Computer use. Routing tiers live in `~/AGENTS.md`; this skill is the how, not the when.

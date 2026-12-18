@@ -1,3 +1,8 @@
+---
+name: shareable_ranking_pages
+description: "Keep shareable pages, recaps, images, and links on one verified version"
+---
+
 # Shareable Pages and Handoff Files
 
 ## Freeze one canonical version

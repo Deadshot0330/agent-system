@@ -1,3 +1,8 @@
+---
+name: shareable_skill_packaging
+description: "Author lean skills and package generalized install guides for sharing"
+---
+
 # Shareable Skill Packaging
 
 Use when Jesse wants to author/trim one of his custom skills, or share a skill (or skill/rule hybrid) with another person for use with their Muse agent. Capable, not gimped: packaging generalizes names/examples, never weakens the procedure.
@@ -17,7 +22,7 @@ Use when Jesse wants to author/trim one of his custom skills, or share a skill (
 1. **Intake gate:** repeatable workflow, >6 lines of non-obvious procedure, clear use/when-not scope. One-off or trivial → no skill.
 2. **Train first:** 1–2 real runs before packaging; rules come from observed misses, not speculation.
 3. **Dual verify:** trigger check (fires on the right request, not adjacent ones) + real-run delta vs no skill. Default `include_in_prompt: false`; true only when nothing else triggers it.
-4. **Publish gate:** portable paths, zero personal state, dual frontmatter (`skill.yaml` + `SKILL.md` YAML `name`/`description`, probe-verified 2026-12-18 on ui_toolkit), `build_catalog.py` clean (0 warnings/leaks).
+4. **Publish gate:** portable paths, zero personal state, dual frontmatter (`skill.yaml` + `SKILL.md` YAML `name`/`description` kept in sync — `build_catalog.py` parity-checks them), `build_catalog.py` clean (0 warnings/leaks).
 
 ## Build the install file
 

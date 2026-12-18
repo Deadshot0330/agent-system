@@ -1,3 +1,8 @@
+---
+name: hands_off_approval_preflight
+description: "Verify the real approval path before promising unattended actions"
+---
+
 # Hands-Off Approval Preflight
 
 ## Map each permission separately

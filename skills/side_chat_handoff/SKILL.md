@@ -1,3 +1,8 @@
+---
+name: side_chat_handoff
+description: "Decide when to split off a side chat, seed it cleanly, and verify handoff"
+---
+
 # Side Chat Handoff
 
 Use this with the standing rule in `~/AGENTS.md`: main chat is home base, and Jesse wants an occasional suggestion when a topic becomes pointed, recurring, or project-like enough to benefit from its own side chat. The rule makes Muse notice the moment; this skill is the procedure after that.

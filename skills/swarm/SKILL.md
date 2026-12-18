@@ -1,3 +1,8 @@
+---
+name: swarm
+description: "Run parallel Muse subagents with Split/Lens scoping, sizing, and usage logging"
+---
+
 # Swarm
 
 Parallel Muse subagents, coordinated by Muse (Sybil). Designed with Jesse and Gemini Neon sanity-checking, 2026-12-14, after an 8-track PoE2 Tactician research test completed in ~30s for ≤1% weekly usage. v1 — calibrate sizing from the run log over real runs, then edit.

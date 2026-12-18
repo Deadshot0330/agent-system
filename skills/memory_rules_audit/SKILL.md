@@ -1,3 +1,8 @@
+---
+name: memory_rules_audit
+description: "Audit memory, rules, and skills for bloat, drift, and tier balance"
+---
+
 # Memory & Rules Audit
 
 Use when Jesse asks for a memory/rules/skills audit. The standing rule in `~/AGENTS.md` triggers it; this skill is the procedure. Manual on-demand only — never start an unasked recurring audit. (Existing exception: Weekly Memory & Rules Audit cron, Mondays 08:00 America/New_York, report-only, review 2027-01-07.)

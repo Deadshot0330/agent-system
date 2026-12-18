@@ -1,3 +1,8 @@
+---
+name: live_market_budgeting
+description: "Price buy lists against verified holdings in live player markets"
+---
+
 # Live Market Budgeting
 
 ## Verify holdings before pricing the plan

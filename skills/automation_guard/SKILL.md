@@ -1,3 +1,8 @@
+---
+name: automation_guard
+description: "Plan recurring automations with the cheapest mechanism, stop rules, and expiry"
+---
+
 # Automation Guard
 
 Use when Jesse asks for a recurring automation, a watch, or a scheduled check — and whenever setting one up or reviewing the ones that exist. This skill pairs with `project_goal_setup`: a goal can own an automation, and this guard keeps it bounded.

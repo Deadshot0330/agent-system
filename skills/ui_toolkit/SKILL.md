@@ -1,6 +1,6 @@
 ---
 name: ui_toolkit
-description: Select a lean UI and UX toolkit for Muse web builds
+description: "Select a lean UI and UX toolkit for Muse web builds"
 ---
 
 # UI Toolkit

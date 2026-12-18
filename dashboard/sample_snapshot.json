@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T05:54:57.384623+00:00",
+  "generated_at": "2026-12-18T06:39:42.159471+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
     "on_demand": 4,
-    "always_on_lines": 509,
+    "always_on_lines": 549,
     "always_on_listing_est_tokens": 201,
-    "always_on_body_est_tokens": 10181,
+    "always_on_body_est_tokens": 10431,
     "warning_count": 0
   },
   "skills": [
@@ -16,10 +16,10 @@
       "description": "Review another agent's output for verified facts, gaps, and a clear verdict",
       "category": "Work and knowledge",
       "include_in_prompt": true,
-      "line_count": 51,
-      "body_est_tokens": 822,
+      "line_count": 56,
+      "body_est_tokens": 854,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:10:46.019930+00:00",
+      "last_modified": "2026-12-18T06:39:36.572268+00:00",
       "flags": []
     },
     {
@@ -28,10 +28,10 @@
       "description": "Plan recurring automations with the cheapest mechanism, stop rules, and expiry",
       "category": "Work and knowledge",
       "include_in_prompt": true,
-      "line_count": 39,
-      "body_est_tokens": 730,
+      "line_count": 44,
+      "body_est_tokens": 761,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:10:46.025193+00:00",
+      "last_modified": "2026-12-18T06:39:36.572664+00:00",
       "flags": []
     },
     {
@@ -40,10 +40,10 @@
       "description": "Control Jesse's Windows PC for native apps, monitor layouts, and canvas UIs",
       "category": "Work and knowledge",
       "include_in_prompt": false,
-      "line_count": 28,
-      "body_est_tokens": 631,
+      "line_count": 33,
+      "body_est_tokens": 662,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T05:40:16.480080+00:00",
+      "last_modified": "2026-12-18T06:39:36.573006+00:00",
       "flags": []
     },
     {
@@ -52,10 +52,10 @@
       "description": "Delegate tasks to Gemini via Antigravity CLI with quota and review gates",
       "category": "Work and knowledge",
       "include_in_prompt": true,
-      "line_count": 71,
-      "body_est_tokens": 2056,
+      "line_count": 76,
+      "body_est_tokens": 2087,
       "listing_est_tokens": 22,
-      "last_modified": "2026-12-18T05:10:46.025915+00:00",
+      "last_modified": "2026-12-18T06:39:36.575291+00:00",
       "flags": []
     },
     {
@@ -64,10 +64,10 @@
       "description": "Verify the real approval path before promising unattended actions",
       "category": "Work and knowledge",
       "include_in_prompt": true,
-      "line_count": 47,
-      "body_est_tokens": 850,
+      "line_count": 52,
+      "body_est_tokens": 882,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:10:46.026255+00:00",
+      "last_modified": "2026-12-18T06:39:36.575767+00:00",
       "flags": []
     },
     {
@@ -76,10 +76,10 @@
       "description": "Price buy lists against verified holdings in live player markets",
       "category": "Shopping",
       "include_in_prompt": true,
-      "line_count": 55,
-      "body_est_tokens": 862,
+      "line_count": 60,
+      "body_est_tokens": 891,
       "listing_est_tokens": 22,
-      "last_modified": "2026-12-18T05:10:46.030602+00:00",
+      "last_modified": "2026-12-18T06:39:36.576107+00:00",
       "flags": []
     },
     {
@@ -88,10 +88,10 @@
       "description": "Audit memory, rules, and skills for bloat, drift, and tier balance",
       "category": "Work and knowledge",
       "include_in_prompt": false,
-      "line_count": 40,
-      "body_est_tokens": 906,
+      "line_count": 45,
+      "body_est_tokens": 934,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T05:10:46.036240+00:00",
+      "last_modified": "2026-12-18T06:39:36.576477+00:00",
       "flags": []
     },
     {
@@ -100,10 +100,10 @@
       "description": "Choose between a project goal and a side chat, then set up the approved option",
       "category": "Work and knowledge",
       "include_in_prompt": false,
-      "line_count": 54,
-      "body_est_tokens": 945,
+      "line_count": 59,
+      "body_est_tokens": 977,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T05:10:46.036647+00:00",
+      "last_modified": "2026-12-18T06:39:36.576968+00:00",
       "flags": []
     },
     {
@@ -112,10 +112,10 @@
       "description": "Keep shareable pages, recaps, images, and links on one verified version",
       "category": "Creation",
       "include_in_prompt": true,
-      "line_count": 63,
-      "body_est_tokens": 1178,
+      "line_count": 68,
+      "body_est_tokens": 1209,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:10:46.036980+00:00",
+      "last_modified": "2026-12-18T06:39:36.579002+00:00",
       "flags": []
     },
     {
@@ -124,10 +124,10 @@
       "description": "Author lean skills and package generalized install guides for sharing",
       "category": "Work and knowledge",
       "include_in_prompt": true,
-      "line_count": 48,
-      "body_est_tokens": 1174,
+      "line_count": 53,
+      "body_est_tokens": 1209,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:54:57.252901+00:00",
+      "last_modified": "2026-12-18T06:39:38.596310+00:00",
       "flags": []
     },
     {
@@ -136,10 +136,10 @@
       "description": "Decide when to split off a side chat, seed it cleanly, and verify handoff",
       "category": "Work and knowledge",
       "include_in_prompt": false,
-      "line_count": 58,
-      "body_est_tokens": 846,
+      "line_count": 63,
+      "body_est_tokens": 876,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T05:10:46.037457+00:00",
+      "last_modified": "2026-12-18T06:39:36.579558+00:00",
       "flags": []
     },
     {
@@ -148,10 +148,10 @@
       "description": "Run parallel Muse subagents with Split/Lens scoping, sizing, and usage logging",
       "category": "Work and knowledge",
       "include_in_prompt": true,
-      "line_count": 53,
-      "body_est_tokens": 1406,
+      "line_count": 58,
+      "body_est_tokens": 1434,
       "listing_est_tokens": 21,
-      "last_modified": "2026-12-18T05:10:46.037764+00:00",
+      "last_modified": "2026-12-18T06:39:36.579789+00:00",
       "flags": []
     },
     {
@@ -161,9 +161,9 @@
       "category": "Creation",
       "include_in_prompt": true,
       "line_count": 82,
-      "body_est_tokens": 1103,
+      "body_est_tokens": 1104,
       "listing_est_tokens": 16,
-      "last_modified": "2026-12-18T05:54:57.277715+00:00",
+      "last_modified": "2026-12-18T06:39:36.580111+00:00",
       "flags": []
     }
   ]

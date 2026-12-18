@@ -32,6 +32,9 @@ def scan(skills_dir=None):
         for f in ("title", "description", "category", "include_in_prompt"):
             if not meta.get(f):
                 flags.append("missing_field"); errors.append(f"{d.name}: missing {f}")
+        fm = re.match(r"---\nname:\s*(.+)\ndescription:\s*\"?(.+?)\"?\n---", body)
+        if fm and (fm.group(1).strip() != d.name or fm.group(2).strip() != meta.get("description", "")):
+            flags.append("frontmatter_mismatch"); errors.append(f"{d.name}: frontmatter parity mismatch")
         if len(meta.get("description", "")) > 160:
             flags.append("long_description")
         if always and lines > 100:

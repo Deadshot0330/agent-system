@@ -18,14 +18,14 @@
       "summary": "Personal market-budgeting workflow for pricing buy lists against verified holdings."
     }
   ],
-  "generated_at": "2026-12-18T05:55:01.048197+00:00",
+  "generated_at": "2026-12-18T06:39:42.159471+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
     "on_demand": 4,
-    "always_on_lines": 509,
+    "always_on_lines": 549,
     "always_on_listing_est_tokens": 201,
-    "always_on_body_est_tokens": 10181,
+    "always_on_body_est_tokens": 10431,
     "warning_count": 0
   },
   "tiers": {
@@ -44,10 +44,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Review another agent's output for verified facts, gaps, and a clear verdict",
-      "lines": 51,
-      "est_tokens": 822,
+      "lines": 56,
+      "est_tokens": 854,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:10:46.019930+00:00",
+      "last_modified": "2026-12-18T06:39:36.572268+00:00",
       "flags": []
     },
     {
@@ -60,10 +60,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Plan recurring automations with the cheapest mechanism, stop rules, and expiry",
-      "lines": 39,
-      "est_tokens": 730,
+      "lines": 44,
+      "est_tokens": 761,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:10:46.025193+00:00",
+      "last_modified": "2026-12-18T06:39:36.572664+00:00",
       "flags": []
     },
     {
@@ -76,10 +76,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Control Jesse's Windows PC for native apps, monitor layouts, and canvas UIs",
-      "lines": 28,
-      "est_tokens": 631,
+      "lines": 33,
+      "est_tokens": 662,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T05:40:16.480080+00:00",
+      "last_modified": "2026-12-18T06:39:36.573006+00:00",
       "flags": []
     },
     {
@@ -92,10 +92,10 @@
       "install_package": "install/gemini-delegation-install.md",
       "has_references": true,
       "description": "Delegate tasks to Gemini via Antigravity CLI with quota and review gates",
-      "lines": 71,
-      "est_tokens": 2056,
+      "lines": 76,
+      "est_tokens": 2087,
       "listing_est_tokens": 22,
-      "last_modified": "2026-12-18T05:10:46.025915+00:00",
+      "last_modified": "2026-12-18T06:39:36.575291+00:00",
       "flags": []
     },
     {
@@ -108,10 +108,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Verify the real approval path before promising unattended actions",
-      "lines": 47,
-      "est_tokens": 850,
+      "lines": 52,
+      "est_tokens": 882,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:10:46.026255+00:00",
+      "last_modified": "2026-12-18T06:39:36.575767+00:00",
       "flags": []
     },
     {
@@ -124,10 +124,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Price buy lists against verified holdings in live player markets",
-      "lines": 55,
-      "est_tokens": 862,
+      "lines": 60,
+      "est_tokens": 891,
       "listing_est_tokens": 22,
-      "last_modified": "2026-12-18T05:10:46.030602+00:00",
+      "last_modified": "2026-12-18T06:39:36.576107+00:00",
       "flags": []
     },
     {
@@ -140,10 +140,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Audit memory, rules, and skills for bloat, drift, and tier balance",
-      "lines": 40,
-      "est_tokens": 906,
+      "lines": 45,
+      "est_tokens": 934,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T05:10:46.036240+00:00",
+      "last_modified": "2026-12-18T06:39:36.576477+00:00",
       "flags": []
     },
     {
@@ -156,10 +156,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Choose between a project goal and a side chat, then set up the approved option",
-      "lines": 54,
-      "est_tokens": 945,
+      "lines": 59,
+      "est_tokens": 977,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T05:10:46.036647+00:00",
+      "last_modified": "2026-12-18T06:39:36.576968+00:00",
       "flags": []
     },
     {
@@ -172,10 +172,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Keep shareable pages, recaps, images, and links on one verified version",
-      "lines": 63,
-      "est_tokens": 1178,
+      "lines": 68,
+      "est_tokens": 1209,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:10:46.036980+00:00",
+      "last_modified": "2026-12-18T06:39:36.579002+00:00",
       "flags": []
     },
     {
@@ -188,10 +188,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Author lean skills and package generalized install guides for sharing",
-      "lines": 48,
-      "est_tokens": 1174,
+      "lines": 53,
+      "est_tokens": 1209,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:54:57.252901+00:00",
+      "last_modified": "2026-12-18T06:39:38.596310+00:00",
       "flags": []
     },
     {
@@ -204,10 +204,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Decide when to split off a side chat, seed it cleanly, and verify handoff",
-      "lines": 58,
-      "est_tokens": 846,
+      "lines": 63,
+      "est_tokens": 876,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T05:10:46.037457+00:00",
+      "last_modified": "2026-12-18T06:39:36.579558+00:00",
       "flags": []
     },
     {
@@ -220,10 +220,10 @@
       "install_package": "install/swarm-install.md",
       "has_references": false,
       "description": "Run parallel Muse subagents with Split/Lens scoping, sizing, and usage logging",
-      "lines": 53,
-      "est_tokens": 1406,
+      "lines": 58,
+      "est_tokens": 1434,
       "listing_est_tokens": 21,
-      "last_modified": "2026-12-18T05:10:46.037764+00:00",
+      "last_modified": "2026-12-18T06:39:36.579789+00:00",
       "flags": []
     },
     {
@@ -237,9 +237,9 @@
       "has_references": false,
       "description": "Select a lean UI and UX toolkit for Muse web builds",
       "lines": 82,
-      "est_tokens": 1103,
+      "est_tokens": 1104,
       "listing_est_tokens": 16,
-      "last_modified": "2026-12-18T05:54:57.277715+00:00",
+      "last_modified": "2026-12-18T06:39:36.580111+00:00",
       "flags": []
     }
   ]
