@@ -123,8 +123,11 @@ def main():
     errors += leak_scan({"CATALOG.json": cat_text, "README.md": new_readme})
     if errors:
         print("VALIDATION FAILED:"); [print(" -", e) for e in errors]; return 1
-    if args.check:
-        print(f"CHECK OK {len(skills)} skills, 0 leak hits"); return 0
+    if args.check or args.skills_dir:  # snapshot-only: never rewrite repo catalog/README from an external skills dir
+        if args.snapshot_out and not args.check:
+            out = Path(args.snapshot_out).expanduser(); out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(json.dumps(snapshot(skills, cat), indent=2) + chr(10))
+        print(f"{'CHECK' if args.check else 'SNAPSHOT'} OK {len(skills)} skills, 0 leak hits"); return 0
     (REPO / "CATALOG.json").write_text(cat_text)
     readme_path.write_text(new_readme)
     if args.snapshot_out:
