@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T07:11:02.716241+00:00",
+  "generated_at": "2026-12-18T08:41:04.672358+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
     "on_demand": 4,
-    "always_on_lines": 551,
+    "always_on_lines": 578,
     "always_on_listing_est_tokens": 203,
-    "always_on_body_est_tokens": 10492,
+    "always_on_body_est_tokens": 11224,
     "warning_count": 0
   },
   "skills": [
@@ -81,10 +81,10 @@
       "description": "Price Path of Exile 2 trade buy lists against verified currency holdings",
       "category": "Shopping",
       "include_in_prompt": true,
-      "line_count": 62,
-      "body_est_tokens": 946,
+      "line_count": 89,
+      "body_est_tokens": 1678,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T07:01:34.856527+00:00",
+      "last_modified": "2026-12-18T08:41:04.573838+00:00",
       "flags": [],
       "published": true
     },
