@@ -20,9 +20,10 @@ def parse_yaml(path):
             if k.strip() in FIELDS:
                 data[k.strip()] = v.strip().strip("'\"")
     return data
-def scan():
+def scan(skills_dir=None):
     skills, errors = [], []
-    for d in sorted(p for p in (REPO / "skills").iterdir() if p.is_dir()):
+    root = Path(skills_dir).expanduser() if skills_dir else REPO / "skills"
+    for d in sorted(p for p in root.iterdir() if p.is_dir()):
         meta = parse_yaml(d / "skill.yaml") if (d / "skill.yaml").exists() else {}; body_path = d / "SKILL.md"
         if not body_path.exists():
             errors.append(f"{d.name}: missing SKILL.md"); continue
@@ -106,9 +107,9 @@ def snapshot(skills, cat):
                         "last_modified": s["last_modified"], "flags": s["flags"]} for s in dash]}
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--snapshot-out", help="also write dashboard snapshot JSON here"); ap.add_argument("--check", action="store_true", help="validate only, write nothing")
+    ap.add_argument("--snapshot-out", help="also write dashboard snapshot JSON here"); ap.add_argument("--skills-dir", help="scan this skills dir instead of repo skills/"); ap.add_argument("--check", action="store_true", help="validate only, write nothing")
     args = ap.parse_args()
-    skills, errors = scan()
+    skills, errors = scan(args.skills_dir)
     cat = catalog(skills)
     cat_text = json.dumps(cat, indent=2) + "\n"
     readme_path = REPO / "README.md"

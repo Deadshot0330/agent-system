@@ -78,6 +78,7 @@ CATALOG.json         # Generated skill index
 CHANGELOG.md         # Breaking changes for training agents
 LICENSE              # MIT
 README.md            # This catalog (tables auto-synced)
+dashboard/           # Read-only skill dashboard kit
 docs/                # Protocol notes (Tier 3)
 install/             # Install packages (Tier 1)
 rules/
@@ -95,6 +96,10 @@ skills/
 Not included: memory/identity files, credentials or sessions, logs, Space code, media.
 
 ---
+
+## Dashboard
+
+[`dashboard/`](dashboard/) bundles a lean kit to build your own read-only skill Prompt-Budget & Outlier Radar Space from your snapshot.
 
 ## Maintaining (Jesse / Sybil)
 

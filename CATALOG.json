@@ -18,14 +18,14 @@
       "summary": "Personal market-budgeting workflow for pricing buy lists against verified holdings."
     }
   ],
-  "generated_at": "2026-12-18T05:45:19.138914+00:00",
+  "generated_at": "2026-12-18T05:55:01.048197+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
     "on_demand": 4,
-    "always_on_lines": 497,
+    "always_on_lines": 509,
     "always_on_listing_est_tokens": 201,
-    "always_on_body_est_tokens": 9986,
+    "always_on_body_est_tokens": 10181,
     "warning_count": 0
   },
   "tiers": {
@@ -188,10 +188,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Author lean skills and package generalized install guides for sharing",
-      "lines": 41,
-      "est_tokens": 1002,
+      "lines": 48,
+      "est_tokens": 1174,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T05:10:46.037220+00:00",
+      "last_modified": "2026-12-18T05:54:57.252901+00:00",
       "flags": []
     },
     {
@@ -236,10 +236,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Select a lean UI and UX toolkit for Muse web builds",
-      "lines": 77,
-      "est_tokens": 1080,
+      "lines": 82,
+      "est_tokens": 1103,
       "listing_est_tokens": 16,
-      "last_modified": "2026-12-18T05:10:46.038086+00:00",
+      "last_modified": "2026-12-18T05:54:57.277715+00:00",
       "flags": []
     }
   ]

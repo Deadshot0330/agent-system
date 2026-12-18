@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-12-18T05:54:57.384623+00:00",
+  "summary": {
+    "total": 13,
+    "always_on": 9,
+    "on_demand": 4,
+    "always_on_lines": 509,
+    "always_on_listing_est_tokens": 201,
+    "always_on_body_est_tokens": 10181,
+    "warning_count": 0
+  },
+  "skills": [
+    {
+      "slug": "agent_output_review",
+      "title": "Agent Output Review",
+      "description": "Review another agent's output for verified facts, gaps, and a clear verdict",
+      "category": "Work and knowledge",
+      "include_in_prompt": true,
+      "line_count": 51,
+      "body_est_tokens": 822,
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T05:10:46.019930+00:00",
+      "flags": []
+    },
+    {
+      "slug": "automation_guard",
+      "title": "Automation Guard",
+      "description": "Plan recurring automations with the cheapest mechanism, stop rules, and expiry",
+      "category": "Work and knowledge",
+      "include_in_prompt": true,
+      "line_count": 39,
+      "body_est_tokens": 730,
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T05:10:46.025193+00:00",
+      "flags": []
+    },
+    {
+      "slug": "desktop_pc_control",
+      "title": "Desktop PC Control",
+      "description": "Control Jesse's Windows PC for native apps, monitor layouts, and canvas UIs",
+      "category": "Work and knowledge",
+      "include_in_prompt": false,
+      "line_count": 28,
+      "body_est_tokens": 631,
+      "listing_est_tokens": 0,
+      "last_modified": "2026-12-18T05:40:16.480080+00:00",
+      "flags": []
+    },
+    {
+      "slug": "gemini_delegation",
+      "title": "Gemini Delegation",
+      "description": "Delegate tasks to Gemini via Antigravity CLI with quota and review gates",
+      "category": "Work and knowledge",
+      "include_in_prompt": true,
+      "line_count": 71,
+      "body_est_tokens": 2056,
+      "listing_est_tokens": 22,
+      "last_modified": "2026-12-18T05:10:46.025915+00:00",
+      "flags": []
+    },
+    {
+      "slug": "hands_off_approval_preflight",
+      "title": "Hands-Off Approval Preflight",
+      "description": "Verify the real approval path before promising unattended actions",
+      "category": "Work and knowledge",
+      "include_in_prompt": true,
+      "line_count": 47,
+      "body_est_tokens": 850,
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T05:10:46.026255+00:00",
+      "flags": []
+    },
+    {
+      "slug": "live_market_budgeting",
+      "title": "Live Market Budgeting",
+      "description": "Price buy lists against verified holdings in live player markets",
+      "category": "Shopping",
+      "include_in_prompt": true,
+      "line_count": 55,
+      "body_est_tokens": 862,
+      "listing_est_tokens": 22,
+      "last_modified": "2026-12-18T05:10:46.030602+00:00",
+      "flags": []
+    },
+    {
+      "slug": "memory_rules_audit",
+      "title": "Memory & Rules Audit",
+      "description": "Audit memory, rules, and skills for bloat, drift, and tier balance",
+      "category": "Work and knowledge",
+      "include_in_prompt": false,
+      "line_count": 40,
+      "body_est_tokens": 906,
+      "listing_est_tokens": 0,
+      "last_modified": "2026-12-18T05:10:46.036240+00:00",
+      "flags": []
+    },
+    {
+      "slug": "project_goal_setup",
+      "title": "Project Goal Setup",
+      "description": "Choose between a project goal and a side chat, then set up the approved option",
+      "category": "Work and knowledge",
+      "include_in_prompt": false,
+      "line_count": 54,
+      "body_est_tokens": 945,
+      "listing_est_tokens": 0,
+      "last_modified": "2026-12-18T05:10:46.036647+00:00",
+      "flags": []
+    },
+    {
+      "slug": "shareable_ranking_pages",
+      "title": "Shareable Pages and Handoff Files",
+      "description": "Keep shareable pages, recaps, images, and links on one verified version",
+      "category": "Creation",
+      "include_in_prompt": true,
+      "line_count": 63,
+      "body_est_tokens": 1178,
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T05:10:46.036980+00:00",
+      "flags": []
+    },
+    {
+      "slug": "shareable_skill_packaging",
+      "title": "Shareable Skill Packaging",
+      "description": "Author lean skills and package generalized install guides for sharing",
+      "category": "Work and knowledge",
+      "include_in_prompt": true,
+      "line_count": 48,
+      "body_est_tokens": 1174,
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T05:54:57.252901+00:00",
+      "flags": []
+    },
+    {
+      "slug": "side_chat_handoff",
+      "title": "Side Chat Handoff",
+      "description": "Decide when to split off a side chat, seed it cleanly, and verify handoff",
+      "category": "Work and knowledge",
+      "include_in_prompt": false,
+      "line_count": 58,
+      "body_est_tokens": 846,
+      "listing_est_tokens": 0,
+      "last_modified": "2026-12-18T05:10:46.037457+00:00",
+      "flags": []
+    },
+    {
+      "slug": "swarm",
+      "title": "Swarm",
+      "description": "Run parallel Muse subagents with Split/Lens scoping, sizing, and usage logging",
+      "category": "Work and knowledge",
+      "include_in_prompt": true,
+      "line_count": 53,
+      "body_est_tokens": 1406,
+      "listing_est_tokens": 21,
+      "last_modified": "2026-12-18T05:10:46.037764+00:00",
+      "flags": []
+    },
+    {
+      "slug": "ui_toolkit",
+      "title": "UI Toolkit",
+      "description": "Select a lean UI and UX toolkit for Muse web builds",
+      "category": "Creation",
+      "include_in_prompt": true,
+      "line_count": 82,
+      "body_est_tokens": 1103,
+      "listing_est_tokens": 16,
+      "last_modified": "2026-12-18T05:54:57.277715+00:00",
+      "flags": []
+    }
+  ]
+}
