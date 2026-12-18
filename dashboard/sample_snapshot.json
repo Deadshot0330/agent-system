@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T07:01:37.134320+00:00",
+  "generated_at": "2026-12-18T07:11:02.716241+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
     "on_demand": 4,
     "always_on_lines": 551,
     "always_on_listing_est_tokens": 203,
-    "always_on_body_est_tokens": 10486,
+    "always_on_body_est_tokens": 10492,
     "warning_count": 0
   },
   "skills": [
@@ -20,7 +20,8 @@
       "body_est_tokens": 854,
       "listing_est_tokens": 24,
       "last_modified": "2026-12-18T06:39:36.572268+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "automation_guard",
@@ -32,7 +33,8 @@
       "body_est_tokens": 761,
       "listing_est_tokens": 24,
       "last_modified": "2026-12-18T06:39:36.572664+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "desktop_pc_control",
@@ -44,7 +46,8 @@
       "body_est_tokens": 662,
       "listing_est_tokens": 0,
       "last_modified": "2026-12-18T06:39:36.573006+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "gemini_delegation",
@@ -56,7 +59,8 @@
       "body_est_tokens": 2087,
       "listing_est_tokens": 22,
       "last_modified": "2026-12-18T06:39:36.575291+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "hands_off_approval_preflight",
@@ -68,7 +72,8 @@
       "body_est_tokens": 882,
       "listing_est_tokens": 24,
       "last_modified": "2026-12-18T06:39:36.575767+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "live_market_budgeting",
@@ -80,7 +85,8 @@
       "body_est_tokens": 946,
       "listing_est_tokens": 24,
       "last_modified": "2026-12-18T07:01:34.856527+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "memory_rules_audit",
@@ -92,7 +98,8 @@
       "body_est_tokens": 934,
       "listing_est_tokens": 0,
       "last_modified": "2026-12-18T06:39:36.576477+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "project_goal_setup",
@@ -104,7 +111,8 @@
       "body_est_tokens": 977,
       "listing_est_tokens": 0,
       "last_modified": "2026-12-18T06:39:36.576968+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "shareable_ranking_pages",
@@ -116,7 +124,8 @@
       "body_est_tokens": 1209,
       "listing_est_tokens": 24,
       "last_modified": "2026-12-18T06:39:36.579002+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "shareable_skill_packaging",
@@ -125,10 +134,11 @@
       "category": "Work and knowledge",
       "include_in_prompt": true,
       "line_count": 53,
-      "body_est_tokens": 1209,
+      "body_est_tokens": 1215,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T06:39:38.596310+00:00",
-      "flags": []
+      "last_modified": "2026-12-18T07:11:02.654129+00:00",
+      "flags": [],
+      "published": true
     },
     {
       "slug": "side_chat_handoff",
@@ -140,7 +150,8 @@
       "body_est_tokens": 876,
       "listing_est_tokens": 0,
       "last_modified": "2026-12-18T06:39:36.579558+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "swarm",
@@ -152,7 +163,8 @@
       "body_est_tokens": 1434,
       "listing_est_tokens": 21,
       "last_modified": "2026-12-18T06:39:36.579789+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     },
     {
       "slug": "ui_toolkit",
@@ -164,7 +176,8 @@
       "body_est_tokens": 1104,
       "listing_est_tokens": 16,
       "last_modified": "2026-12-18T06:39:36.580111+00:00",
-      "flags": []
+      "flags": [],
+      "published": true
     }
   ]
 }

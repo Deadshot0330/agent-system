@@ -26,7 +26,7 @@ Check CHANGELOG.md for breaking changes since the SHA I last trained from. Summa
 |---|---|---|
 | **1 — Install-Ready** | [`install/`](install/) (3 packages) | Install via each file's prompt; check prerequisites; preserve local deviations. |
 | **2 — Adapt-Only** | General skills in [`skills/`](skills/) | Adapt to your setup, names, and tools. Never blind-copy. |
-| **3 — Template-Only** | [`rules/workspace-rules.md`](rules/workspace-rules.md), [`docs/protocols.md`](docs/protocols.md), personal skills | Mine patterns only. Do not install as-is. |
+| **3 — Template-Only** | Personal skills (e.g. `desktop_pc_control`, `live_market_budgeting`) | Mine patterns only. Do not install as-is. |
 
 ---
 
@@ -79,9 +79,7 @@ CHANGELOG.md         # Breaking changes for training agents
 LICENSE              # MIT
 README.md            # This catalog (tables auto-synced)
 dashboard/           # Read-only skill dashboard kit
-docs/                # Protocol notes (Tier 3)
 install/             # Install packages (Tier 1)
-rules/
   workspace-rules.md # Jesse's workspace rules (Tier 3)
 scripts/
   agy-run.sh         # Antigravity delegation wrapper
@@ -111,7 +109,7 @@ python3 scripts/build_catalog.py   # validate + leak-scan + regenerate catalog
 
 Conventions: [`AGENTS.md`](AGENTS.md). Breaking changes: [`CHANGELOG.md`](CHANGELOG.md).
 
-Restore: copy `skills/*` to `~/workspace/custom-skills/`, `rules/workspace-rules.md` to `~/AGENTS.md` (review first), `scripts/agy-run.sh` to `~/workspace/tools/antigravity/` (executable; `agy` signed in separately). Verify discoverability and `include_in_prompt` flags.
+Restore: copy `skills/*` to `~/workspace/custom-skills/`, `scripts/agy-run.sh` to `~/workspace/tools/antigravity/` (executable; `agy` signed in separately). Verify discoverability and `include_in_prompt` flags.
 
 ---
 

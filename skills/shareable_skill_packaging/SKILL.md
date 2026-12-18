@@ -19,10 +19,10 @@ Use when Jesse wants to author/trim one of his custom skills, or share a skill (
 
 ## Onboarding rubric (new skill → publishable)
 
-1. **Intake gate:** repeatable workflow, >6 lines of non-obvious procedure, clear use/when-not scope. One-off or trivial → no skill.
-2. **Train first:** 1–2 real runs before packaging; rules come from observed misses, not speculation.
-3. **Dual verify:** trigger check (fires on the right request, not adjacent ones) + real-run delta vs no skill. Default `include_in_prompt: false`; true only when nothing else triggers it.
-4. **Publish gate:** portable paths, zero personal state, dual frontmatter (`skill.yaml` + `SKILL.md` YAML `name`/`description` kept in sync — `build_catalog.py` parity-checks them), `build_catalog.py` clean (0 warnings/leaks).
+1. **Incubate (intake gate): repeatable workflow, >6 lines of non-obvious procedure, clear use/when-not scope. One-off or trivial → no skill.
+2. **Harden (train first): 1–2 real runs before packaging; rules come from observed misses, not speculation.
+3. **Promote (dual verify): trigger check (fires on the right request, not adjacent ones) + real-run delta vs no skill. Default `include_in_prompt: false`; true only when nothing else triggers it.
+4. **Gate (publish): portable paths, zero personal state, dual frontmatter (`skill.yaml` + `SKILL.md` YAML `name`/`description` kept in sync — `build_catalog.py` parity-checks them), `build_catalog.py` clean (0 warnings/leaks).
 
 ## Build the install file
 

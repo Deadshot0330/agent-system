@@ -85,7 +85,7 @@ def catalog(skills):
                     "warning_count": sum(len(s["flags"]) for s in skills)},
         "tiers": {"install-ready": "install/ packages, install as directed preserving local deviations",
                   "adapt-only": "skills/ general, adapt to your setup, never blind-copy",
-                  "template-only": "rules/, docs/, and Jesse-specific skills, mine patterns only"},
+                  "template-only": "Jesse-specific skills, mine patterns only"},
         "skills": skills,
     }
 def readme_table(skills):
@@ -107,7 +107,8 @@ def snapshot(skills, cat):
                         "category": s["category"], "include_in_prompt": s["include_in_prompt"],
                         "line_count": s["lines"], "body_est_tokens": s["est_tokens"],
                         "listing_est_tokens": s["listing_est_tokens"],
-                        "last_modified": s["last_modified"], "flags": s["flags"]} for s in dash]}
+                        "last_modified": s["last_modified"], "flags": s["flags"],
+                        "published": (REPO / "skills" / s["slug"]).is_dir()} for s in dash]}
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--snapshot-out", help="also write dashboard snapshot JSON here"); ap.add_argument("--skills-dir", help="scan this skills dir instead of repo skills/"); ap.add_argument("--check", action="store_true", help="validate only, write nothing")
@@ -133,6 +134,9 @@ def main():
         print(f"{'CHECK' if args.check else 'SNAPSHOT'} OK {len(skills)} skills, 0 leak hits"); return 0
     (REPO / "CATALOG.json").write_text(cat_text)
     readme_path.write_text(new_readme)
+    sample = REPO / "dashboard" / "sample_snapshot.json"
+    if sample.parent.is_dir():
+        sample.write_text(json.dumps(snapshot(skills, cat), indent=2) + "\n")
     if args.snapshot_out:
         out = Path(args.snapshot_out).expanduser(); out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps(snapshot(skills, cat), indent=2) + "\n")

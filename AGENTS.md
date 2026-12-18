@@ -2,7 +2,7 @@
 
 Guidance for AI agents browsing, adapting from, or maintaining this repository.
 
-> **Note:** This file is the **repository guide**. Jesse's personal Muse workspace rules live in [`rules/workspace-rules.md`](rules/workspace-rules.md) and are **Tier 3 (template-only — never blind-copy)**.
+> **Note:** This file is the **repository guide**, not Jesse's personal workspace rules (those stay local, unpublished).
 
 ## Fast Discovery
 
@@ -13,7 +13,7 @@ Read [`CATALOG.json`](CATALOG.json) first. One file lists every skill's slug, ca
 - **Scope check:** This repo is read-only training material. Adapt skills into your user's local workspace; never edit or push to `Deadshot0330/agent-system`. Note the commit SHA you trained from and check `CHANGELOG.md` on updates.
 - **Tier 1 (`install/`):** Install as directed, check prerequisites, and preserve existing local deviations.
 - **Tier 2 (general `skills/`):** Adapt to your user's setup, names, and tools; never blind-copy.
-- **Tier 3 (`rules/workspace-rules.md`, `docs/protocols.md`, personal skills):** Mine patterns only; do not install as-is.
+- **Tier 3 (personal skills):** Mine patterns only; do not install as-is.
 
 ## Updating Skills & Catalog (Jesse / Sybil Only)
 

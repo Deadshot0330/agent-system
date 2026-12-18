@@ -18,20 +18,20 @@
       "summary": "Personal market-budgeting workflow for pricing buy lists against verified holdings."
     }
   ],
-  "generated_at": "2026-12-18T07:01:37.134320+00:00",
+  "generated_at": "2026-12-18T07:11:02.716241+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
     "on_demand": 4,
     "always_on_lines": 551,
     "always_on_listing_est_tokens": 203,
-    "always_on_body_est_tokens": 10486,
+    "always_on_body_est_tokens": 10492,
     "warning_count": 0
   },
   "tiers": {
     "install-ready": "install/ packages, install as directed preserving local deviations",
     "adapt-only": "skills/ general, adapt to your setup, never blind-copy",
-    "template-only": "rules/, docs/, and Jesse-specific skills, mine patterns only"
+    "template-only": "Jesse-specific skills, mine patterns only"
   },
   "skills": [
     {
@@ -189,9 +189,9 @@
       "has_references": false,
       "description": "Author lean skills and package generalized install guides for sharing",
       "lines": 53,
-      "est_tokens": 1209,
+      "est_tokens": 1215,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T06:39:38.596310+00:00",
+      "last_modified": "2026-12-18T07:11:02.654129+00:00",
       "flags": []
     },
     {
