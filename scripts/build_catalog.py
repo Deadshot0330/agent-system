@@ -8,7 +8,7 @@ CATEGORIES = [("work-and-knowledge", "Work and knowledge", "Work & Knowledge", "
               ("creation", "Creation", "Creation", "Workflows for building lean web interfaces and keeping shareable outputs synced to one verified version."),
               ("shopping", "Shopping", "Shopping", "Personal market-budgeting workflow for pricing buy lists against verified holdings.")]
 TEMPLATE_ONLY = {"desktop_pc_control", "live_market_budgeting", "shareable_skill_packaging"}
-INSTALL_PKG = {"swarm": "install/swarm-install.md", "gemini_delegation": "install/gemini-delegation-install.md"}
+INSTALL_PKG = {"swarm": "install/swarm-install.md", "gemini_delegation": "install/gemini-delegation-install.md", "automation_guard": "install/automation-guard-install.md", "memory_rules_audit": "install/memory-rules-audit-install.md"}
 LEAKS = [r"[\w.+-]+@gmail\.com", r"C:\\Users\\", r"/Users/", r"/home/[a-z][\w-]*",
          r"(?i)(api[_-]?key|token|secret)\s*[:=]\s*['\"][^'\"]{8,}"]
 COORD = re.compile(r"\[\s*-?\d{3,4}\s*,\s*-?\d{3,4}\s*,\s*\d{3,4}\s*,\s*\d{3,4}\s*\]")
@@ -125,7 +125,7 @@ def main():
                             "<!-- CATALOG:START -->\n" + readme_table(skills) +
                             "\n<!-- CATALOG:END -->", readme, flags=re.S)
     errors += leak_scan({"CATALOG.json": cat_text, "README.md": new_readme})
-    for inst, slug in [("install/swarm-install.md", "swarm"), ("install/gemini-delegation-install.md", "gemini_delegation")]:
+    for inst, slug in [("install/swarm-install.md", "swarm"), ("install/gemini-delegation-install.md", "gemini_delegation"), ("install/automation-guard-install.md", "automation_guard"), ("install/memory-rules-audit-install.md", "memory_rules_audit")]:
         f = REPO / inst
         if f.exists() and not args.skills_dir:
             m = re.search(r"Source-SHA: ([0-9a-f]{12})", f.read_text())

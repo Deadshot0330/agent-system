@@ -18,7 +18,7 @@
       "summary": "Personal market-budgeting workflow for pricing buy lists against verified holdings."
     }
   ],
-  "generated_at": "2026-12-18T08:53:24.184228+00:00",
+  "generated_at": "2026-12-18T08:58:28.733084+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
@@ -57,7 +57,7 @@
       "tier": "adapt-only",
       "include_in_prompt": true,
       "path": "skills/automation_guard/SKILL.md",
-      "install_package": null,
+      "install_package": "install/automation-guard-install.md",
       "has_references": false,
       "description": "Plan recurring automations with the cheapest mechanism, stop rules, and expiry",
       "lines": 44,
@@ -137,7 +137,7 @@
       "tier": "adapt-only",
       "include_in_prompt": false,
       "path": "skills/memory_rules_audit/SKILL.md",
-      "install_package": null,
+      "install_package": "install/memory-rules-audit-install.md",
       "has_references": false,
       "description": "Audit memory, rules, and skills for bloat, drift, and tier balance",
       "lines": 45,
