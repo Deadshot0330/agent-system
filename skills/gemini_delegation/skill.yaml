@@ -1,5 +1,5 @@
 name: gemini_delegation
 title: Gemini Delegation
-description: Delegate research or a second opinion to Gemini through Antigravity CLI with safe read-only defaults, quota discipline, and Agent Output Review before acting.
+description: Delegate to Gemini via Antigravity CLI: quota, review rules
 category: Work and knowledge
 include_in_prompt: true

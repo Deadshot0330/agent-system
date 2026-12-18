@@ -102,7 +102,7 @@ def snapshot(skills, cat):
                         "last_modified": s["last_modified"], "flags": s["flags"]} for s in dash]}
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--snapshot-out", help="also write dashboard snapshot JSON here")
+    ap.add_argument("--snapshot-out", help="also write dashboard snapshot JSON here"); ap.add_argument("--check", action="store_true", help="validate only, write nothing")
     args = ap.parse_args()
     skills, errors = scan()
     cat = catalog(skills)
@@ -118,6 +118,8 @@ def main():
     errors += leak_scan({"CATALOG.json": cat_text, "README.md": new_readme})
     if errors:
         print("VALIDATION FAILED:"); [print(" -", e) for e in errors]; return 1
+    if args.check:
+        print(f"CHECK OK {len(skills)} skills, 0 leak hits"); return 0
     (REPO / "CATALOG.json").write_text(cat_text)
     readme_path.write_text(new_readme)
     if args.snapshot_out:

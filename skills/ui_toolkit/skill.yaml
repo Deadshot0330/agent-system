@@ -1,5 +1,5 @@
 name: ui_toolkit
 title: UI Toolkit
-description: Choose a lean UI and UX toolkit for Muse web builds, using core libraries only when they fit the stack and adding situational tools for specific interactions.
+description: Choose lean UI/UX toolkit for Muse web builds
 category: Creation
 include_in_prompt: true

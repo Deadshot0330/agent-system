@@ -1,34 +1,40 @@
 # Memory & Rules Audit
 
-Use when Jesse asks for a memory/rules audit. The standing rule in `~/AGENTS.md` triggers it; this skill is the procedure.Weekly Memory & Rules Audit cron runs Mondays 08:00 America/New_York (report-only, review 2027-01-07); other audits on request.
+Use when Jesse asks for a memory/rules/skills audit. The standing rule in `~/AGENTS.md` triggers it; this skill is the procedure. Manual on-demand only — never start an unasked recurring audit. (Existing exception: Weekly Memory & Rules Audit cron, Mondays 08:00 America/New_York, report-only, review 2027-01-07.)
 
 ## Inventory first
 
-- Measure `~/MEMORY.md`, `~/AGENTS.md`, and `~/USER.md` (bytes and lines) and list custom skills with their category and `include_in_prompt` setting.
-- Find the longest entries. A few project bullets taking a large share of `MEMORY.md` is the usual bloat pattern: layered history stacked in one bullet, with superseded states still readable as current.
-- Check each fact has one home: durable facts and preferences in `~/MEMORY.md`, working rules in `~/AGENTS.md`, identity/communication profile in `~/USER.md` with a pointer instead of duplicated context. Flag duplicates and drift between files.
+- Measure `~/MEMORY.md`, `~/AGENTS.md`, `~/USER.md` (bytes/lines); list custom skills with category, `include_in_prompt`, line count. Run `python3 ~/workspace/agent-system-repo/scripts/build_catalog.py --check` for catalog validation/leak scan.
+- Find longest entries; layered history with superseded states readable as current is the usual bloat pattern.
+- One home per fact: durable facts/preferences `~/MEMORY.md`, working rules `~/AGENTS.md`, identity/communication `~/USER.md` with pointer, not duplication. Flag duplicates/drift.
 
-## Check for stale, contradictory, expiring
+## Skill classification
 
-- Entries that contradict themselves or each other, including an old state and its replacement in the same bullet.
-- Dated entries whose date has passed or is about to: launches, expiries, "current state" snapshots, blockers, and anything labelled temporary, pending, or unconfirmed.
-- Rules duplicated across files, template text left in rules files, and skills using invented categories or an `include_in_prompt` setting that does not match how they are triggered.
-- Label unconfirmed claims as unconfirmed. Verify size or state claims against the actual files; do not repeat a threshold or mechanism nobody has observed.
+- Read the full `SKILL.md` before any merge/delete verdict — never judge by name/description.
+- Classify each skill: `keep` (unique trigger, lean), `patch` (missing rule/pitfall/path), `merge` (overlaps another trigger/workflow), `disable-archive` (unused/superseded, unique lessons folded elsewhere), `reconcile-drift` (live vs repo mirror vs install package diverged).
+- Overlap: one canonical survivor; move only unique verified rules into it, rare detail to `references/` with a one-line pointer. No alias/forwarder shims — they keep trigger overlap alive. Adjacent-but-valid pair gets a one-line routing note each.
+- Tiering (Muse mapping): spine = `AGENTS.md` standing rules; routers = `include_in_prompt: true` listings; JIT leaves = `include_in_prompt: false` loaded by trigger; disabled/archived = out of the index. Do not bloat the spine or add prompt slots to fix discoverability — fix the trigger/routing note instead.
+
+## Stale, contradictory, expiring
+
+- Entries contradicting themselves/each other; dated entries past/about to pass (launches, expiries, snapshots, temporary/pending/unconfirmed).
+- Invented categories, `include_in_prompt` not matching how a skill is triggered, template text left in rules.
+- Label unconfirmed as unconfirmed; verify size/state claims against actual files, never repeat an unobserved threshold.
+- Compounding: at the 2nd occurrence of a miss (or 1 serious footgun), propose a one-sentence rule + check placed where it loads *before* the decision. Resolve contradictions directly instead of stacking a third rule on top. No new tracker/board just to remember a lesson.
 
 ## Propose, then wait
 
-- Present findings with proposed fixes grouped so Jesse can approve all or part. Change nothing before his approval.
-- For expiring entries, prefer one refresh after the date passes over editing twice.
-- Before trimming project history, verify it survives somewhere retrievable: dated daily memory notes, the relevant side chat seed, or a goal/reference file. If it does, trim to current state, boundaries, and a pointer. If it does not, propose where it moves first.
-- If Jesse wants something forgotten rather than trimmed, route that through the forget workflow instead of manual deletion.
+- Output: audit table (item | issue | recommendation | tier) + top 3 highest-impact actions. Group fixes so Jesse can approve all or part. Change nothing before approval.
+- Expiring entries: one refresh after the date passes beats editing twice.
+- Before trimming history, verify it survives retrievably (daily notes, side-chat seed, goal/reference file); if not, propose where it moves first.
+- Forgotten, not trimmed → forget workflow, not manual deletion.
 
 ## Apply and verify
 
-- Apply only the approved fixes. Fix the single wrong entry rather than resetting a file.
-- Verify from fresh state: new file sizes, no leftover fragments of trimmed entries, rules still present in their one home, skills still discoverable.
-- Report before/after sizes and anything deliberately left for a later date.
-- Record the audit run and any candidate-status change only after fixes are approved, folded into an existing entry where possible rather than adding bloat mid-audit.
+- Apply only approved fixes; fix the single wrong entry, never reset a file.
+- Verify fresh: new sizes, no leftover fragments, rules in their one home, skills discoverable, `build_catalog.py` exit 0 with 0 warnings/leaks after mirroring.
+- Report before/after sizes and anything deliberately left for later. Record the run folded into an existing entry, not new bloat.
 
 ## Test standard
 
-The audit worked if Jesse can approve fixes from the findings alone, every trimmed fact is either still retrievable or explicitly dropped with his OK, no file duplicates another's job, and the verified sizes show the bloat actually went down.
+Jesse can approve from the findings alone; trimmed facts retrievable or explicitly dropped with his OK; no file duplicates another's job; verified sizes/catalog show bloat actually went down.

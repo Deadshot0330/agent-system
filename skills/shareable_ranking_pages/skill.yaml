@@ -1,6 +1,6 @@
 name: shareable_ranking_pages
 title: Shareable Pages and Handoff Files
-description: Keep a shareable ranking or data page, the chat summary, any image, the public link and any revised handoff files on one verified version when creating, updating or resending them.
+description: Keep page, chat, image, public link on one verified version
 category: Creation
 include_in_prompt: true
 skill_improvement:

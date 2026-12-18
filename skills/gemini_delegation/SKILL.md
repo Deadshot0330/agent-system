@@ -68,3 +68,4 @@ Gemini output is another agent's output: Agent Output Review before acting — s
 - Quota exhausted/rate-limit: do not retry until reset. Muse falls back, tells Jesse, notes reset time if shown.
 - EOF/eligibility on `usage`/`models`: note, retry once later, do not hammer; the `-p` path is what matters.
 - Auth failure: suspect refresh timeout first, not dead sign-in. Check for pending `oauth2.googleapis.com` approval prompt (Allow always = permanent fix), retry once. Only if that fails, stop and tell Jesse re-auth needs his code; never ask for a code on first failure.
+- Match leash to strength: stronger model gets outcome/evidence/boundaries + improve-or-reject invite, not prescribed steps; weaker gets tight scope + non-goals. On over-leash/permission stop, inspect the exact blocked op and resume/widen the same session — never respawn fresh or widen global allowlists.

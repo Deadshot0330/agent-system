@@ -1,5 +1,5 @@
 name: desktop_pc_control
 title: Desktop PC Control
-description: Drive Jesse's Windows PC via Muse desktop Computer use for native apps, monitor/window layout, and canvas UIs, with verified reliability rules and hard guardrails.
+description: Drive Jesse's Windows PC: native apps, monitors, canvas UIs
 category: Work and knowledge
 include_in_prompt: false

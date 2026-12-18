@@ -35,29 +35,29 @@ Read CATALOG.json and README.md in my agent-system fork. Follow the Consumption 
 
 | Skill | Tier | Prompt | Lines | Summary |
 |---|---|---|---|---|
-| `shareable_ranking_pages` | adapt-only | always-on | 63 | Keep a shareable ranking or data page, the chat summary, any image, the public link and any revised handoff files on one verified version when creating, updating or resending them. |
-| `ui_toolkit` | adapt-only | always-on | 77 | Choose a lean UI and UX toolkit for Muse web builds, using core libraries only when they fit the stack and adding situational tools for specific interactions. |
+| `shareable_ranking_pages` | adapt-only | always-on | 63 | Keep page, chat, image, public link on one verified version |
+| `ui_toolkit` | adapt-only | always-on | 77 | Choose lean UI/UX toolkit for Muse web builds |
 
 ### Shopping
 
 | Skill | Tier | Prompt | Lines | Summary |
 |---|---|---|---|---|
-| `live_market_budgeting` | template-only | always-on | 55 | Price a multi-item buy list against verified holdings in a live player or resale market, converting every currency and checking selectable listings before recommending what to buy or defer. |
+| `live_market_budgeting` | template-only | always-on | 55 | Price buy lists against holdings in live player markets |
 
 ### Work and knowledge
 
 | Skill | Tier | Prompt | Lines | Summary |
 |---|---|---|---|---|
-| `agent_output_review` | adapt-only | always-on | 51 | Review output Jesse pastes from another agent, separating sourced facts from estimates and projections, checking decisive claims, and flagging contradictions or unconfirmed points before acting on it. |
-| `automation_guard` | adapt-only | always-on | 39 | Set up recurring automations efficiently with a purpose, cheapest mechanism, cost estimate, stop condition, and expiry, then keep them in a registry reconciled against the real scheduled jobs. |
-| `desktop_pc_control` | template-only | on-demand | 32 | Drive Jesse's Windows PC via Muse desktop Computer use for native apps, monitor/window layout, and canvas UIs, with verified reliability rules and hard guardrails. |
-| `gemini_delegation` | adapt-only | always-on | 70 | Delegate research or a second opinion to Gemini through Antigravity CLI with safe read-only defaults, quota discipline, and Agent Output Review before acting. |
-| `hands_off_approval_preflight` | adapt-only | always-on | 47 | Verify the real approval path before promising unattended replies or actions, so standing permission, channel routing, and any required approval taps are settled before setup scales. |
-| `memory_rules_audit` | adapt-only | on-demand | 34 | Audit Jesse's memory, rules, profile, and custom skills for bloat, stale or contradictory entries, and duplication, then propose fixes for his approval before changing anything. |
-| `project_goal_setup` | adapt-only | on-demand | 54 | Recognize when a project earns a multi-step goal in the Goals tab, a side chat, both, or neither, then plan and set up the approved goal with Jesse. |
-| `shareable_skill_packaging` | template-only | always-on | 32 | Package one of Jesse's skills or skill/rule hybrids as a generalized install file another person's Muse can install, with a recipient-sent request message and read-back verification. |
-| `side_chat_handoff` | adapt-only | on-demand | 58 | Decide when a pointed, recurring, or project-like topic earns a side chat, then seed the approved chat with a concise recap and verify it landed. |
-| `swarm` | adapt-only | always-on | 52 | Run parallel Muse subagents coordinated by Muse when Jesse types /swarm or says swarm this, with sizing rubric, Split/Lens modes, output contract, and usage logging. |
+| `agent_output_review` | adapt-only | always-on | 51 | Review pasted other-agent output: facts vs estimates, verdict |
+| `automation_guard` | adapt-only | always-on | 39 | Set up recurring automations: cheapest mechanism, stop, expiry |
+| `desktop_pc_control` | template-only | on-demand | 32 | Drive Jesse's Windows PC: native apps, monitors, canvas UIs |
+| `gemini_delegation` | adapt-only | always-on | 71 | Delegate to Gemini via Antigravity CLI: quota, review rules |
+| `hands_off_approval_preflight` | adapt-only | always-on | 47 | Verify approval path before promising unattended actions |
+| `memory_rules_audit` | adapt-only | on-demand | 40 | Audit memory, rules, skills: bloat, stale, duplication, tiers |
+| `project_goal_setup` | adapt-only | on-demand | 54 | Decide goal vs side chat vs both, set up the approved one |
+| `shareable_skill_packaging` | template-only | always-on | 41 | Author lean skills; package generalized install files to share |
+| `side_chat_handoff` | adapt-only | on-demand | 58 | Decide, seed, and verify a side chat for a pointed topic |
+| `swarm` | adapt-only | always-on | 53 | Run parallel Muse subagents: Split/Lens, sizing, usage log |
 <!-- CATALOG:END -->
 
 ## Layout & Excluded on Purpose

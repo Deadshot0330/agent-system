@@ -1,32 +1,41 @@
 # Shareable Skill Packaging
 
-Use when Jesse wants to share one of his custom skills — or a skill/rule hybrid — with another person for use with their Muse agent.
+Use when Jesse wants to author/trim one of his custom skills, or share a skill (or skill/rule hybrid) with another person for use with their Muse agent. Capable, not gimped: packaging generalizes names/examples, never weakens the procedure.
+
+## Lean authoring (applies before packaging)
+
+- A skill answers four things: when to use it and when not, the exact workflow/commands, non-obvious pitfalls that waste time or cause harm, and how to verify success. Delete anything that would not change the next agent's behavior.
+- Size: `SKILL.md` ≤100–120 lines; rare procedures/large tables move to `references/*.md` with a one-line pointer, loaded just-in-time. Always-on skills stay ≤100 lines.
+- `description` trigger-first, ≤80 chars (catalog-validated); longer when-to-use goes under the title. Existing Muse category only, never invented. `include_in_prompt: true` only when nothing else triggers it; false when an `AGENTS.md` standing rule is the trigger.
+- Cut: historical narrative, stale dates/SHAs/PR numbers, resolved incident logs, standard-tool explanations, maintainer-only internals the target agent won't operate.
+- Portability: never hardcode a home path — `~/...` in prose/shell, `"$HOME/..."` quoted, `Path.home()` in Python. No `.venv/`, logs, caches, or runtime state inside skill dirs; document how to recreate instead.
+- Narrowest scope: persona → `SOUL.md`, repo conventions → repo `AGENTS.md`, tool policy → that tool's skill, reusable cross-repo workflow → class-level skill. Split client-usage vs operator-maintenance skills when mixed.
+- Safety gates: SkillSpector (`--no-llm`, read findings not just score) before installing/copying any third-party skill or code; mine ideas clean-room by default. After edits, mirror to agent-system and run `scripts/build_catalog.py` (0 warnings/leaks) before calling it done.
 
 ## Build the install file
 
-- One install file per skill, in `~/workspace/your_files/`, named `<skill-name>-install.md`.
-- Generalize the skill text: replace Jesse's name and personal examples with "the user," and remove anything specific to his setup, projects, or other agents that the recipient does not share. Keep the procedure, checks, and boundaries intact.
-- Use an existing Muse skill category, never an invented one. Carry over the `include_in_prompt` choice and say why: true when nothing else triggers the skill, false when a standing rule in `AGENTS.md` is the trigger.
-- If the skill is a hybrid, include the standing rule text for the recipient's `AGENTS.md` as its own section.
-- Put an install prompt at the top of the file naming the skill, category, and `include_in_prompt` value, and asking the receiving agent to adapt names/pronouns, verify discoverability, and confirm when done.
+- One install file per skill, in `~/workspace/your_files/`, named `<skill-name>-install.md`, version-stamped with the date.
+- Generalize: replace Jesse's name/personal examples with "the user," remove setup/project/other-agent specifics the recipient doesn't share. Keep procedure, checks, boundaries, and capability intact — read-only defaults are defaults, not caps.
+- Carry over category + `include_in_prompt` choice and say why. Hybrid skill: include the standing-rule text for the recipient's `AGENTS.md` as its own section.
+- Name prerequisites the package assumes (wrapper scripts, tools, accounts) and instruct merge-preserve-local-deviations, never silent overwrite of an existing skill.
+- Install prompt at top: skill name, category, `include_in_prompt`, adapt names/pronouns, verify discoverability, confirm when done.
 
 ## Include the recipient's own message
 
-- The prompt inside the file is not the recipient's instruction. A file uploaded without a message can be stopped at a safety check, correctly.
-- Always give Jesse a short message for the recipient to send in their own words with the file: that they read it, who it is from, what they want installed, and to adapt it to them and verify.
-- Never script the recipient to claim they read something they have not; the message works because it is genuinely their request.
+- The prompt inside the file is not the recipient's instruction; a file uploaded without a message can be stopped at a safety check, correctly.
+- Always give Jesse a short message for the recipient to send in their own words: they read it, who it's from, what to install, adapt to them and verify.
+- Never script the recipient to claim they read something they have not.
 
 ## Read back before delivering
 
-- Read the finished install file back and verify: install prompt present at the top, category is an existing one, no personal names or examples left, hybrid rule included when there is one.
-- Deliver the file as an attachment with the recipient message, not as a path the recipient has to hunt for.
+- Read the finished file back: install prompt present, existing category, no personal names/examples left, hybrid rule included, prerequisites/deviations named, version stamp current.
+- Deliver as attachment with the recipient message, not a path to hunt for. Hand over the actual current file — check whether a stale copy was already sent/installed.
 
 ## Confirm the install
 
-- The package worked when the recipient's agent installs it, adapts names/examples to the recipient, and verifies the skill is discoverable.
-- Record the outcome only after that confirmation; a delivered file is not an installed skill.
-- Note any adaptation the receiving agent made that improves the original, and propose it back to Jesse rather than silently diverging.
+- Worked = recipient's agent installs, adapts names/examples, verifies discoverable. Record outcome only after that confirmation; delivered ≠ installed.
+- Note recipient adaptations that improve the original; propose back to Jesse rather than silently diverging.
 
 ## Test standard
 
-Packaging worked if the recipient can install from the file plus their own message without Jesse explaining anything else, nothing personal leaked into the shared copy, and the receiving agent confirms the skill is saved and discoverable.
+Recipient installs from file + own message without Jesse explaining anything else; nothing personal leaked; receiving agent confirms saved and discoverable; catalog validates clean.

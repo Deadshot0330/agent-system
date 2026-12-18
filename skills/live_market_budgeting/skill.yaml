@@ -1,6 +1,6 @@
 name: live_market_budgeting
 title: Live Market Budgeting
-description: Price a multi-item buy list against verified holdings in a live player or resale market, converting every currency and checking selectable listings before recommending what to buy or defer.
+description: Price buy lists against holdings in live player markets
 category: Shopping
 include_in_prompt: true
 skill_improvement:

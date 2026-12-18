@@ -1,5 +1,5 @@
 name: project_goal_setup
 title: Project Goal Setup
-description: Recognize when a project earns a multi-step goal in the Goals tab, a side chat, both, or neither, then plan and set up the approved goal with Jesse.
+description: Decide goal vs side chat vs both, set up the approved one
 category: Work and knowledge
 include_in_prompt: false

@@ -1,5 +1,5 @@
 name: side_chat_handoff
 title: Side Chat Handoff
-description: Decide when a pointed, recurring, or project-like topic earns a side chat, then seed the approved chat with a concise recap and verify it landed.
+description: Decide, seed, and verify a side chat for a pointed topic
 category: Work and knowledge
 include_in_prompt: false
