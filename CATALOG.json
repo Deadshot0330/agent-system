@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "repository": "Deadshot0330/agent-system",
+  "generated_at": "2026-12-18T04:51:14.337580+00:00",
+  "summary": {
+    "total": 13,
+    "always_on": 9,
+    "on_demand": 4,
+    "always_on_lines": 486,
+    "always_on_listing_est_tokens": 445,
+    "always_on_body_est_tokens": 9480,
+    "warning_count": 13
+  },
+  "tiers": {
+    "install-ready": "install/ packages, install as directed preserving local deviations",
+    "adapt-only": "skills/ general, adapt to your setup, never blind-copy",
+    "template-only": "rules/, docs/, and Jesse-specific skills, mine patterns only"
+  },
+  "skills": [
+    {
+      "slug": "agent_output_review",
+      "title": "Agent Output Review",
+      "category": "Work and knowledge",
+      "tier": "adapt-only",
+      "include_in_prompt": true,
+      "path": "skills/agent_output_review/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Review output Jesse pastes from another agent, separating sourced facts from estimates and projections, checking decisive claims, and flagging contradictions or unconfirmed points before acting on it.",
+      "lines": 51,
+      "est_tokens": 822,
+      "listing_est_tokens": 55,
+      "last_modified": "2026-12-16T09:15:44.715903+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "automation_guard",
+      "title": "Automation Guard",
+      "category": "Work and knowledge",
+      "tier": "adapt-only",
+      "include_in_prompt": true,
+      "path": "skills/automation_guard/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Set up recurring automations efficiently with a purpose, cheapest mechanism, cost estimate, stop condition, and expiry, then keep them in a registry reconciled against the real scheduled jobs.",
+      "lines": 39,
+      "est_tokens": 730,
+      "listing_est_tokens": 52,
+      "last_modified": "2026-12-16T09:15:44.726653+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "desktop_pc_control",
+      "title": "Desktop PC Control",
+      "category": "Work and knowledge",
+      "tier": "template-only",
+      "include_in_prompt": false,
+      "path": "skills/desktop_pc_control/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Drive Jesse's Windows PC via Muse desktop Computer use for native apps, monitor/window layout, and canvas UIs, with verified reliability rules and hard guardrails.",
+      "lines": 32,
+      "est_tokens": 665,
+      "listing_est_tokens": 0,
+      "last_modified": "2026-12-17T07:24:53.792180+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "gemini_delegation",
+      "title": "Gemini Delegation",
+      "category": "Work and knowledge",
+      "tier": "adapt-only",
+      "include_in_prompt": true,
+      "path": "skills/gemini_delegation/SKILL.md",
+      "install_package": "install/gemini-delegation-install.md",
+      "has_references": true,
+      "description": "Delegate research or a second opinion to Gemini through Antigravity CLI with safe read-only defaults, quota discipline, and Agent Output Review before acting.",
+      "lines": 70,
+      "est_tokens": 1980,
+      "listing_est_tokens": 44,
+      "last_modified": "2026-12-18T00:53:30.449110+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "hands_off_approval_preflight",
+      "title": "Hands-Off Approval Preflight",
+      "category": "Work and knowledge",
+      "tier": "adapt-only",
+      "include_in_prompt": true,
+      "path": "skills/hands_off_approval_preflight/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Verify the real approval path before promising unattended replies or actions, so standing permission, channel routing, and any required approval taps are settled before setup scales.",
+      "lines": 47,
+      "est_tokens": 850,
+      "listing_est_tokens": 53,
+      "last_modified": "2026-12-16T09:15:44.742417+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "live_market_budgeting",
+      "title": "Live Market Budgeting",
+      "category": "Shopping",
+      "tier": "template-only",
+      "include_in_prompt": true,
+      "path": "skills/live_market_budgeting/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Price a multi-item buy list against verified holdings in a live player or resale market, converting every currency and checking selectable listings before recommending what to buy or defer.",
+      "lines": 55,
+      "est_tokens": 862,
+      "listing_est_tokens": 53,
+      "last_modified": "2026-12-17T07:02:59.092245+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "memory_rules_audit",
+      "title": "Memory & Rules Audit",
+      "category": "Work and knowledge",
+      "tier": "adapt-only",
+      "include_in_prompt": false,
+      "path": "skills/memory_rules_audit/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Audit Jesse's memory, rules, profile, and custom skills for bloat, stale or contradictory entries, and duplication, then propose fixes for his approval before changing anything.",
+      "lines": 34,
+      "est_tokens": 737,
+      "listing_est_tokens": 0,
+      "last_modified": "2026-12-16T09:15:44.749018+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "project_goal_setup",
+      "title": "Project Goal Setup",
+      "category": "Work and knowledge",
+      "tier": "adapt-only",
+      "include_in_prompt": false,
+      "path": "skills/project_goal_setup/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Recognize when a project earns a multi-step goal in the Goals tab, a side chat, both, or neither, then plan and set up the approved goal with Jesse.",
+      "lines": 54,
+      "est_tokens": 945,
+      "listing_est_tokens": 0,
+      "last_modified": "2026-12-16T09:15:44.757718+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "shareable_ranking_pages",
+      "title": "Shareable Pages and Handoff Files",
+      "category": "Creation",
+      "tier": "adapt-only",
+      "include_in_prompt": true,
+      "path": "skills/shareable_ranking_pages/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Keep a shareable ranking or data page, the chat summary, any image, the public link and any revised handoff files on one verified version when creating, updating or resending them.",
+      "lines": 63,
+      "est_tokens": 1178,
+      "listing_est_tokens": 51,
+      "last_modified": "2026-12-16T09:15:44.766741+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "shareable_skill_packaging",
+      "title": "Shareable Skill Packaging",
+      "category": "Work and knowledge",
+      "tier": "template-only",
+      "include_in_prompt": true,
+      "path": "skills/shareable_skill_packaging/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Package one of Jesse's skills or skill/rule hybrids as a generalized install file another person's Muse can install, with a recipient-sent request message and read-back verification.",
+      "lines": 32,
+      "est_tokens": 640,
+      "listing_est_tokens": 52,
+      "last_modified": "2026-12-16T09:15:44.773338+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "side_chat_handoff",
+      "title": "Side Chat Handoff",
+      "category": "Work and knowledge",
+      "tier": "adapt-only",
+      "include_in_prompt": false,
+      "path": "skills/side_chat_handoff/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Decide when a pointed, recurring, or project-like topic earns a side chat, then seed the approved chat with a concise recap and verify it landed.",
+      "lines": 58,
+      "est_tokens": 846,
+      "listing_est_tokens": 0,
+      "last_modified": "2026-12-16T09:15:44.782500+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "swarm",
+      "title": "Swarm",
+      "category": "Work and knowledge",
+      "tier": "adapt-only",
+      "include_in_prompt": true,
+      "path": "skills/swarm/SKILL.md",
+      "install_package": "install/swarm-install.md",
+      "has_references": false,
+      "description": "Run parallel Muse subagents coordinated by Muse when Jesse types /swarm or says swarm this, with sizing rubric, Split/Lens modes, output contract, and usage logging.",
+      "lines": 52,
+      "est_tokens": 1338,
+      "listing_est_tokens": 43,
+      "last_modified": "2026-12-16T11:42:41.411021+00:00",
+      "flags": [
+        "long_description"
+      ]
+    },
+    {
+      "slug": "ui_toolkit",
+      "title": "UI Toolkit",
+      "category": "Creation",
+      "tier": "adapt-only",
+      "include_in_prompt": true,
+      "path": "skills/ui_toolkit/SKILL.md",
+      "install_package": null,
+      "has_references": false,
+      "description": "Choose a lean UI and UX toolkit for Muse web builds, using core libraries only when they fit the stack and adding situational tools for specific interactions.",
+      "lines": 77,
+      "est_tokens": 1080,
+      "listing_est_tokens": 42,
+      "last_modified": "2026-12-16T09:15:44.801459+00:00",
+      "flags": [
+        "long_description"
+      ]
+    }
+  ]
+}

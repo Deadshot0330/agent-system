@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+"""Clean-room catalog builder: CATALOG.json + README table + dashboard snapshot (metadata only)."""
+import argparse, json, re, sys
+from datetime import datetime, timezone; from pathlib import Path
+REPO = Path(__file__).resolve().parent.parent
+FIELDS = ("name", "title", "description", "category", "include_in_prompt")
+TEMPLATE_ONLY = {"desktop_pc_control", "live_market_budgeting", "shareable_skill_packaging"}
+INSTALL_PKG = {"swarm": "install/swarm-install.md", "gemini_delegation": "install/gemini-delegation-install.md"}
+LEAKS = [r"[\w.+-]+@gmail\.com", r"C:\\Users\\", r"/Users/", r"/home/[a-z][\w-]*",
+         r"(?i)(api[_-]?key|token|secret)\s*[:=]\s*['\"][^'\"]{8,}"]
+COORD = re.compile(r"\[\s*-?\d{3,4}\s*,\s*-?\d{3,4}\s*,\s*\d{3,4}\s*,\s*\d{3,4}\s*\]")
+def parse_yaml(path):
+    data = {}
+    for line in path.read_text(errors="ignore").splitlines():
+        if line and not line[0].isspace() and ":" in line:
+            k, v = line.split(":", 1)
+            if k.strip() in FIELDS:
+                data[k.strip()] = v.strip().strip("'\"")
+    return data
+def scan():
+    skills, errors = [], []
+    for d in sorted(p for p in (REPO / "skills").iterdir() if p.is_dir()):
+        meta = parse_yaml(d / "skill.yaml") if (d / "skill.yaml").exists() else {}; body_path = d / "SKILL.md"
+        if not body_path.exists():
+            errors.append(f"{d.name}: missing SKILL.md"); continue
+        body = body_path.read_text(errors="ignore"); lines = body.count("\n") + (1 if body and not body.endswith("\n") else 0)
+        always = str(meta.get("include_in_prompt", "")).lower() == "true"; flags = []
+        for f in ("title", "description", "category", "include_in_prompt"):
+            if not meta.get(f):
+                flags.append("missing_field"); errors.append(f"{d.name}: missing {f}")
+        if len(meta.get("description", "")) > 80:
+            flags.append("long_description")
+        if always and lines > 100:
+            flags.append("always_on_outlier")
+        if lines > 120:
+            flags.append("size_outlier")
+        slug = meta.get("name") or d.name; pkg = INSTALL_PKG.get(slug)
+        if pkg and not (REPO / pkg).exists():
+            errors.append(f"{slug}: install package missing {pkg}")
+        mtime = max(p.stat().st_mtime for p in (body_path, d / "skill.yaml") if p.exists()); skills.append({
+            "slug": slug, "title": meta.get("title", ""), "category": meta.get("category", ""),
+            "tier": "template-only" if slug in TEMPLATE_ONLY else "adapt-only",
+            "include_in_prompt": always, "path": f"skills/{d.name}/SKILL.md",
+            "install_package": pkg, "has_references": (d / "references").is_dir(),
+            "description": meta.get("description", ""), "lines": lines,
+            "est_tokens": round(len(body) / 4),
+            "listing_est_tokens": round(len(f"{slug} {meta.get('description','')}") / 4) if always else 0,
+            "last_modified": datetime.fromtimestamp(mtime, timezone.utc).isoformat(),
+            "flags": sorted(set(flags)),
+        })
+    return skills, errors
+def leak_scan(texts):
+    hits = []
+    for label, text in texts.items():
+        for pat in LEAKS:
+            if re.search(pat, text):
+                hits.append(f"{label}: leak pattern {pat}")
+    for p in sorted((REPO / "install").glob("*.md")):
+        text = p.read_text(errors="ignore")
+        for pat in LEAKS:
+            if re.search(pat, text):
+                hits.append(f"install/{p.name}: leak pattern {pat}")
+        if COORD.search(text):
+            hits.append(f"install/{p.name}: monitor coordinates")
+    return hits
+def catalog(skills):
+    on = [s for s in skills if s["include_in_prompt"]]
+    return {
+        "schema_version": 1,
+        "repository": "Deadshot0330/agent-system",
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "summary": {"total": len(skills), "always_on": len(on),
+                    "on_demand": len(skills) - len(on),
+                    "always_on_lines": sum(s["lines"] for s in on),
+                    "always_on_listing_est_tokens": sum(s["listing_est_tokens"] for s in on),
+                    "always_on_body_est_tokens": sum(s["est_tokens"] for s in on),
+                    "warning_count": sum(len(s["flags"]) for s in skills)},
+        "tiers": {"install-ready": "install/ packages, install as directed preserving local deviations",
+                  "adapt-only": "skills/ general, adapt to your setup, never blind-copy",
+                  "template-only": "rules/, docs/, and Jesse-specific skills, mine patterns only"},
+        "skills": skills,
+    }
+def readme_table(skills):
+    out = []
+    for cat in sorted({s["category"] for s in skills}):
+        out += [f"### {cat}", "", "| Skill | Tier | Prompt | Lines | Summary |",
+                "|---|---|---|---|---|"]
+        for s in sorted((x for x in skills if x["category"] == cat), key=lambda x: x["slug"]):
+            out.append(f"| `{s['slug']}` | {s['tier']} | "
+                       f"{'always-on' if s['include_in_prompt'] else 'on-demand'} | {s['lines']} | "
+                       f"{s['description']} |")
+        out.append("")
+    return "\n".join(out).rstrip()
+def snapshot(skills, cat):
+    dash = [dict(s, flags=[f for f in s["flags"] if f != "long_description"]) for s in skills]
+    summary = dict(cat["summary"], warning_count=sum(len(s["flags"]) for s in dash))
+    return {"generated_at": cat["generated_at"], "summary": summary,
+            "skills": [{"slug": s["slug"], "title": s["title"], "description": s["description"],
+                        "category": s["category"], "include_in_prompt": s["include_in_prompt"],
+                        "line_count": s["lines"], "body_est_tokens": s["est_tokens"],
+                        "listing_est_tokens": s["listing_est_tokens"],
+                        "last_modified": s["last_modified"], "flags": s["flags"]} for s in dash]}
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--snapshot-out", help="also write dashboard snapshot JSON here")
+    args = ap.parse_args()
+    skills, errors = scan()
+    cat = catalog(skills)
+    cat_text = json.dumps(cat, indent=2) + "\n"
+    readme_path = REPO / "README.md"
+    readme = readme_path.read_text()
+    if "<!-- CATALOG:START -->" not in readme or "<!-- CATALOG:END -->" not in readme:
+        errors.append("README.md: CATALOG markers missing"); new_readme = readme
+    else:
+        new_readme = re.sub(r"<!-- CATALOG:START -->.*?<!-- CATALOG:END -->",
+                            "<!-- CATALOG:START -->\n" + readme_table(skills) +
+                            "\n<!-- CATALOG:END -->", readme, flags=re.S)
+    errors += leak_scan({"CATALOG.json": cat_text, "README.md": new_readme})
+    if errors:
+        print("VALIDATION FAILED:"); [print(" -", e) for e in errors]; return 1
+    (REPO / "CATALOG.json").write_text(cat_text)
+    readme_path.write_text(new_readme)
+    if args.snapshot_out:
+        out = Path(args.snapshot_out).expanduser(); out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(snapshot(skills, cat), indent=2) + "\n")
+    print(json.dumps(cat["summary"], indent=2))
+    print(f"OK {len(skills)} skills, 0 leak hits")
+    return 0
+if __name__ == "__main__":
+    sys.exit(main())
