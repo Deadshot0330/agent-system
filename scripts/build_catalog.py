@@ -4,6 +4,9 @@ import argparse, json, re, sys
 from datetime import datetime, timezone; from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 FIELDS = ("name", "title", "description", "category", "include_in_prompt")
+CATEGORIES = [("work-and-knowledge", "Work and knowledge", "Work & Knowledge", "Core workflows for delegation, parallel subagents, reviews, workspace organization, auditing, and desktop control."),
+              ("creation", "Creation", "Creation", "Workflows for building lean web interfaces and keeping shareable outputs synced to one verified version."),
+              ("shopping", "Shopping", "Shopping", "Personal market-budgeting workflow for pricing buy lists against verified holdings.")]
 TEMPLATE_ONLY = {"desktop_pc_control", "live_market_budgeting", "shareable_skill_packaging"}
 INSTALL_PKG = {"swarm": "install/swarm-install.md", "gemini_delegation": "install/gemini-delegation-install.md"}
 LEAKS = [r"[\w.+-]+@gmail\.com", r"C:\\Users\\", r"/Users/", r"/home/[a-z][\w-]*",
@@ -67,7 +70,8 @@ def catalog(skills):
     on = [s for s in skills if s["include_in_prompt"]]
     return {
         "schema_version": 1,
-        "repository": "Deadshot0330/agent-system",
+        "repository": "https://github.com/Deadshot0330/agent-system",
+        "categories": [{"id": c[0], "title": c[2], "summary": c[3]} for c in CATEGORIES],
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "summary": {"total": len(skills), "always_on": len(on),
                     "on_demand": len(skills) - len(on),
@@ -82,15 +86,15 @@ def catalog(skills):
     }
 def readme_table(skills):
     out = []
-    for cat in sorted({s["category"] for s in skills}):
-        out += [f"### {cat}", "", "| Skill | Tier | Prompt | Lines | Summary |",
-                "|---|---|---|---|---|"]
-        for s in sorted((x for x in skills if x["category"] == cat), key=lambda x: x["slug"]):
-            out.append(f"| `{s['slug']}` | {s['tier']} | "
-                       f"{'always-on' if s['include_in_prompt'] else 'on-demand'} | {s['lines']} | "
-                       f"{s['description']} |")
+    for _id, key, title, summary in CATEGORIES:
+        group = sorted((s for s in skills if s["category"] == key), key=lambda s: s["slug"])
+        if not group: continue
+        out += [f"### {title}", "", f"_{summary}_", "", "| Skill | When to use | Tier / Install |", "|---|---|---|"]
+        for s in group:
+            tier = f"[Install package]({s['install_package']})" if s["install_package"] else ("Template-only" if s["tier"] == "template-only" else "Adapt-only")
+            out.append(f"| [`{s['slug']}`](skills/{s['slug']}/SKILL.md) | {s['description']} | {tier} |")
         out.append("")
-    return "\n".join(out).rstrip()
+    return chr(10).join(out).rstrip()
 def snapshot(skills, cat):
     dash = [dict(s, flags=[f for f in s["flags"] if f != "long_description"]) for s in skills]
     summary = dict(cat["summary"], warning_count=sum(len(s["flags"]) for s in dash))

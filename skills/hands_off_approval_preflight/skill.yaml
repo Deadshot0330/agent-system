@@ -1,6 +1,6 @@
 name: hands_off_approval_preflight
 title: Hands-Off Approval Preflight
-description: Verify approval path before promising unattended actions
+description: Verify the real approval path before promising unattended actions
 category: Work and knowledge
 include_in_prompt: true
 skill_improvement:

@@ -1,5 +1,5 @@
 name: swarm
 title: Swarm
-description: Run parallel Muse subagents: Split/Lens, sizing, usage log
+description: Run parallel Muse subagents with Split/Lens scoping, sizing, and usage logging
 category: Work and knowledge
 include_in_prompt: true

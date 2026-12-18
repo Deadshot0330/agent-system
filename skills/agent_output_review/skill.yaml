@@ -1,5 +1,5 @@
 name: agent_output_review
 title: Agent Output Review
-description: Review pasted other-agent output: facts vs estimates, verdict
+description: Review another agent's output for verified facts, gaps, and a clear verdict
 category: Work and knowledge
 include_in_prompt: true

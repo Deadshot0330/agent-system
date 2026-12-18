@@ -1,5 +1,5 @@
 name: gemini_delegation
 title: Gemini Delegation
-description: Delegate to Gemini via Antigravity CLI: quota, review rules
+description: Delegate tasks to Gemini via Antigravity CLI with quota and review gates
 category: Work and knowledge
 include_in_prompt: true

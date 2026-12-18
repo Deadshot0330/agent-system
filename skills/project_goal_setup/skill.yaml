@@ -1,5 +1,5 @@
 name: project_goal_setup
 title: Project Goal Setup
-description: Decide goal vs side chat vs both, set up the approved one
+description: Choose between a project goal and a side chat, then set up the approved option
 category: Work and knowledge
 include_in_prompt: false

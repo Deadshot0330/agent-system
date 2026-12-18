@@ -1,5 +1,5 @@
 name: memory_rules_audit
 title: Memory & Rules Audit
-description: Audit memory, rules, skills: bloat, stale, duplication, tiers
+description: Audit memory, rules, and skills for bloat, drift, and tier balance
 category: Work and knowledge
 include_in_prompt: false

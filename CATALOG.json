@@ -1,13 +1,30 @@
 {
   "schema_version": 1,
-  "repository": "Deadshot0330/agent-system",
-  "generated_at": "2026-12-18T04:55:42.770497+00:00",
+  "repository": "https://github.com/Deadshot0330/agent-system",
+  "categories": [
+    {
+      "id": "work-and-knowledge",
+      "title": "Work & Knowledge",
+      "summary": "Core workflows for delegation, parallel subagents, reviews, workspace organization, auditing, and desktop control."
+    },
+    {
+      "id": "creation",
+      "title": "Creation",
+      "summary": "Workflows for building lean web interfaces and keeping shareable outputs synced to one verified version."
+    },
+    {
+      "id": "shopping",
+      "title": "Shopping",
+      "summary": "Personal market-budgeting workflow for pricing buy lists against verified holdings."
+    }
+  ],
+  "generated_at": "2026-12-18T05:10:58.242612+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
     "on_demand": 4,
     "always_on_lines": 497,
-    "always_on_listing_est_tokens": 172,
+    "always_on_listing_est_tokens": 201,
     "always_on_body_est_tokens": 9986,
     "warning_count": 0
   },
@@ -26,11 +43,11 @@
       "path": "skills/agent_output_review/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Review pasted other-agent output: facts vs estimates, verdict",
+      "description": "Review another agent's output for verified facts, gaps, and a clear verdict",
       "lines": 51,
       "est_tokens": 822,
-      "listing_est_tokens": 20,
-      "last_modified": "2026-12-18T04:53:54.947676+00:00",
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T05:10:46.019930+00:00",
       "flags": []
     },
     {
@@ -42,11 +59,11 @@
       "path": "skills/automation_guard/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Set up recurring automations: cheapest mechanism, stop, expiry",
+      "description": "Plan recurring automations with the cheapest mechanism, stop rules, and expiry",
       "lines": 39,
       "est_tokens": 730,
-      "listing_est_tokens": 20,
-      "last_modified": "2026-12-18T04:53:54.947954+00:00",
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T05:10:46.025193+00:00",
       "flags": []
     },
     {
@@ -58,11 +75,11 @@
       "path": "skills/desktop_pc_control/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Drive Jesse's Windows PC: native apps, monitors, canvas UIs",
+      "description": "Control Jesse's Windows PC for native apps, monitor layouts, and canvas UIs",
       "lines": 32,
       "est_tokens": 665,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T04:53:54.948151+00:00",
+      "last_modified": "2026-12-18T05:10:46.025621+00:00",
       "flags": []
     },
     {
@@ -74,11 +91,11 @@
       "path": "skills/gemini_delegation/SKILL.md",
       "install_package": "install/gemini-delegation-install.md",
       "has_references": true,
-      "description": "Delegate to Gemini via Antigravity CLI: quota, review rules",
+      "description": "Delegate tasks to Gemini via Antigravity CLI with quota and review gates",
       "lines": 71,
       "est_tokens": 2056,
-      "listing_est_tokens": 19,
-      "last_modified": "2026-12-18T04:53:57.520228+00:00",
+      "listing_est_tokens": 22,
+      "last_modified": "2026-12-18T05:10:46.025915+00:00",
       "flags": []
     },
     {
@@ -90,11 +107,11 @@
       "path": "skills/hands_off_approval_preflight/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Verify approval path before promising unattended actions",
+      "description": "Verify the real approval path before promising unattended actions",
       "lines": 47,
       "est_tokens": 850,
-      "listing_est_tokens": 21,
-      "last_modified": "2026-12-18T04:53:54.948608+00:00",
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T05:10:46.026255+00:00",
       "flags": []
     },
     {
@@ -106,11 +123,11 @@
       "path": "skills/live_market_budgeting/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Price buy lists against holdings in live player markets",
+      "description": "Price buy lists against verified holdings in live player markets",
       "lines": 55,
       "est_tokens": 862,
-      "listing_est_tokens": 19,
-      "last_modified": "2026-12-18T04:53:54.949016+00:00",
+      "listing_est_tokens": 22,
+      "last_modified": "2026-12-18T05:10:46.030602+00:00",
       "flags": []
     },
     {
@@ -122,11 +139,11 @@
       "path": "skills/memory_rules_audit/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Audit memory, rules, skills: bloat, stale, duplication, tiers",
+      "description": "Audit memory, rules, and skills for bloat, drift, and tier balance",
       "lines": 40,
       "est_tokens": 906,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T04:53:57.516365+00:00",
+      "last_modified": "2026-12-18T05:10:46.036240+00:00",
       "flags": []
     },
     {
@@ -138,11 +155,11 @@
       "path": "skills/project_goal_setup/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Decide goal vs side chat vs both, set up the approved one",
+      "description": "Choose between a project goal and a side chat, then set up the approved option",
       "lines": 54,
       "est_tokens": 945,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T04:53:54.949663+00:00",
+      "last_modified": "2026-12-18T05:10:46.036647+00:00",
       "flags": []
     },
     {
@@ -154,11 +171,11 @@
       "path": "skills/shareable_ranking_pages/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Keep page, chat, image, public link on one verified version",
+      "description": "Keep shareable pages, recaps, images, and links on one verified version",
       "lines": 63,
       "est_tokens": 1178,
-      "listing_est_tokens": 21,
-      "last_modified": "2026-12-18T04:53:54.949983+00:00",
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T05:10:46.036980+00:00",
       "flags": []
     },
     {
@@ -170,11 +187,11 @@
       "path": "skills/shareable_skill_packaging/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Author lean skills; package generalized install files to share",
+      "description": "Author lean skills and package generalized install guides for sharing",
       "lines": 41,
       "est_tokens": 1002,
-      "listing_est_tokens": 22,
-      "last_modified": "2026-12-18T04:55:42.473623+00:00",
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T05:10:46.037220+00:00",
       "flags": []
     },
     {
@@ -186,11 +203,11 @@
       "path": "skills/side_chat_handoff/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Decide, seed, and verify a side chat for a pointed topic",
+      "description": "Decide when to split off a side chat, seed it cleanly, and verify handoff",
       "lines": 58,
       "est_tokens": 846,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T04:53:54.950414+00:00",
+      "last_modified": "2026-12-18T05:10:46.037457+00:00",
       "flags": []
     },
     {
@@ -202,11 +219,11 @@
       "path": "skills/swarm/SKILL.md",
       "install_package": "install/swarm-install.md",
       "has_references": false,
-      "description": "Run parallel Muse subagents: Split/Lens, sizing, usage log",
+      "description": "Run parallel Muse subagents with Split/Lens scoping, sizing, and usage logging",
       "lines": 53,
       "est_tokens": 1406,
-      "listing_est_tokens": 16,
-      "last_modified": "2026-12-18T04:53:57.522071+00:00",
+      "listing_est_tokens": 21,
+      "last_modified": "2026-12-18T05:10:46.037764+00:00",
       "flags": []
     },
     {
@@ -218,11 +235,11 @@
       "path": "skills/ui_toolkit/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Choose lean UI/UX toolkit for Muse web builds",
+      "description": "Select a lean UI and UX toolkit for Muse web builds",
       "lines": 77,
       "est_tokens": 1080,
-      "listing_est_tokens": 14,
-      "last_modified": "2026-12-18T04:53:54.950807+00:00",
+      "listing_est_tokens": 16,
+      "last_modified": "2026-12-18T05:10:46.038086+00:00",
       "flags": []
     }
   ]

@@ -1,5 +1,5 @@
 name: side_chat_handoff
 title: Side Chat Handoff
-description: Decide, seed, and verify a side chat for a pointed topic
+description: Decide when to split off a side chat, seed it cleanly, and verify handoff
 category: Work and knowledge
 include_in_prompt: false

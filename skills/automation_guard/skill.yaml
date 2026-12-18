@@ -1,5 +1,5 @@
 name: automation_guard
 title: Automation Guard
-description: Set up recurring automations: cheapest mechanism, stop, expiry
+description: Plan recurring automations with the cheapest mechanism, stop rules, and expiry
 category: Work and knowledge
 include_in_prompt: true
