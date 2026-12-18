@@ -8,22 +8,16 @@ Every skill uses a clean `SKILL.md` + `skill.yaml` layout, separates reusable wo
 
 ## Quick Start (For Friends)
 
-### 1. Fork and scope your GitHub App
+Point your Muse at this repo — no fork needed. It reads the catalog, follows the Consumption Fence, and adapts skills locally in your workspace.
 
-1. Accept your collaborator invite and create a **private fork** (`<you>/agent-system`).
-2. Connect your Muse GitHub App using **Only select repositories** and choose **your fork only** — never select *All repositories* or `Deadshot0330/agent-system`.
-3. Treat your fork's `main` branch as a read-only mirror. Pull updates with GitHub's **Sync fork** button, and save installed or adapted skills locally in your Muse workspace instead of editing tracked files in your fork.
-4. Check [`CHANGELOG.md`](CHANGELOG.md) before syncing breaking install, wrapper, or protocol updates.
-
-### 2. Paste the onboarding prompt to your Muse
+### Paste the onboarding prompt to your Muse
 
 ```text
-Read CATALOG.json and README.md in my agent-system fork first. Follow the Consumption Fence strictly:
-1. Confirm your GitHub access is scoped only to my fork (not Deadshot0330/agent-system), and never edit tracked files on fork main.
-2. Start with Tier 1 packages in install/, checking prerequisites and preserving my existing local deviations.
-3. Only adapt Tier 2 skills when I ask for them — strip Jesse-specific names, paths, and examples to fit my setup, and never blind-copy.
-4. Treat Tier 3 files as pattern templates only; do not install them as-is.
-Summarize what you recommend installing first and wait for my approval before saving anything.
+Train from https://github.com/Deadshot0330/agent-system — read CATALOG.json and README.md first, and note the commit SHA you read. Follow the Consumption Fence strictly:
+1. Start with Tier 1 packages in install/, checking prerequisites and preserving my existing local deviations.
+2. Only adapt Tier 2 skills when I ask for them — strip Jesse-specific names, paths, and examples to fit my setup, and never blind-copy.
+3. Treat Tier 3 files as pattern templates only; do not install them as-is.
+Check CHANGELOG.md for breaking changes since the SHA I last trained from. Summarize what you recommend installing first and wait for my approval before saving anything.
 ```
 
 ## For AI Agents Browsing This Repo

@@ -4,7 +4,7 @@ Static state moved out of SKILL.md (Neon trim, 2026-12-17). Read when invocation
 
 ## Accounts & CLI state
 
-- Antigravity CLI at `~/workspace/tools/antigravity/bin/agy` (1.5.30 at install 2026-12-13, auto-updates; installer `~/workspace/tools/antigravity/install.sh`). Just the CLI binary, no GUI. Binary + `HOME=/home/hatch` persist across VM restarts.
+- Antigravity CLI at `~/workspace/tools/antigravity/bin/agy` (1.5.30 at install 2026-12-13, auto-updates; installer `~/workspace/tools/antigravity/install.sh`). Just the CLI binary, no GUI. Binary and home directory persist across VM restarts.
 - Signed in as Jesse's Gemini **Pro** account (Google AI Pro · Trial, 6 months from Dec 2026). Heavy research goes to Pro. Jesse's other account has Gemini Plus, backup/home account. Account emails live in memory, not here.
 - Models: `gemini-4-hydrogen-low/medium/high/xhigh` only on trial — no Neon/Carbon/Claude/Orchestrator. Delegation does not pass `--model`; `--effort` controls reasoning effort.
 - Quota: Antigravity's own model-group five-hour + weekly cap tied to Pro, separate from Gemini app chat usage. Check `agy usage` before unusually large runs.

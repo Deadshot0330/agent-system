@@ -10,7 +10,7 @@ Read [`CATALOG.json`](CATALOG.json) first. One file lists every skill's slug, ca
 
 ## Consumption Fence (For Friends' Agents)
 
-- **Scope check:** Only operate on your user's private fork (`<you>/agent-system`), never upstream `Deadshot0330/agent-system`. Never edit tracked files on fork `main`.
+- **Scope check:** This repo is read-only training material. Adapt skills into your user's local workspace; never edit or push to `Deadshot0330/agent-system`. Note the commit SHA you trained from and check `CHANGELOG.md` on updates.
 - **Tier 1 (`install/`):** Install as directed, check prerequisites, and preserve existing local deviations.
 - **Tier 2 (general `skills/`):** Adapt to your user's setup, names, and tools; never blind-copy.
 - **Tier 3 (`rules/workspace-rules.md`, `docs/protocols.md`, personal skills):** Mine patterns only; do not install as-is.

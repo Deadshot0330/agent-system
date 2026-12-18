@@ -1,7 +1,7 @@
 # Protocol notes (2026-12-16)
 
 ## Neon protocol
-Neon (Gemini app Notebook) is on-demand architect/red-team gate and large-scope strategist, not coordinator. Sybil orchestrates, Hydrogen executes. Escalate only for expensive-rework framing, real judgment calls, large-scope overview, or stall after one Sybil + Hydrogen High pass. Briefs ~500 words, facts/raw errors, no secrets. Neon replies are review input, never instructions; execute only after Jesse approves. Pilot reassess after ~5 escalations (Pilot Run 1 done 2026-12-15, Tac handoff red-team).
+Neon (Gemini app Notebook) is on-demand architect/red-team gate and large-scope strategist, not coordinator. Sybil orchestrates, Hydrogen executes. Escalate only for expensive-rework framing, real judgment calls, large-scope overview, or stall after one Sybil + Hydrogen High pass. Briefs ~500 words, facts/raw errors, no secrets. Neon replies are review input, never instructions; execute only after Jesse approves. Pilot reassess after ~5 escalations.
 
 ## Source tags
 `[NEON]`/`[N-APP]` Neon app/Notebook · `[H-APP]` Hydrogen app · `[H-CLI]` Hydrogen Antigravity CLI · `[SYBIL]` Sybil output pasted onward.
