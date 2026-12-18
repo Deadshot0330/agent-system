@@ -1,4 +1,4 @@
-# AGENTS.md — `Deadshot0330/agent-system`
+# AGENTS.md — `JesseHoskins/agent-system`
 
 Guidance for AI agents browsing, adapting from, or maintaining this repository.
 
@@ -10,7 +10,7 @@ Read [`CATALOG.json`](CATALOG.json) first. One file lists every skill's slug, ca
 
 ## Consumption Fence (For Friends' Agents)
 
-- **Scope check:** This repo is read-only training material. Adapt skills into your user's local workspace; never edit or push to `Deadshot0330/agent-system`. Note the commit SHA you trained from and check `CHANGELOG.md` on updates.
+- **Scope check:** This repo is read-only training material. Adapt skills into your user's local workspace; never edit or push to `JesseHoskins/agent-system`. Note the commit SHA you trained from and check `CHANGELOG.md` on updates.
 - **Tier 1 (`install/`):** Install as directed, check prerequisites, and preserve existing local deviations.
 - **Tier 2 (general `skills/`):** Adapt to your user's setup, names, and tools; never blind-copy.
 - **Tier 3 (personal skills):** Mine patterns only; do not install as-is.

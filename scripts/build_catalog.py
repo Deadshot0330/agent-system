@@ -78,7 +78,7 @@ def catalog(skills):
     on = [s for s in skills if s["include_in_prompt"]]
     return {
         "schema_version": 1,
-        "repository": "https://github.com/Deadshot0330/agent-system",
+        "repository": "https://github.com/JesseHoskins/agent-system",
         "categories": [{"id": c[0], "title": c[2], "summary": c[3]} for c in CATEGORIES],
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "summary": {"total": len(skills), "always_on": len(on),

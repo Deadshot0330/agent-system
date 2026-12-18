@@ -11,7 +11,7 @@ Custom Muse skills and install packages, maintained by Deadshot. 13 skills (9 al
 Point your Muse at this repo. No fork, no clone — it reads the catalog, follows the Consumption Fence, and adapts skills into your workspace.
 
 ```text
-Train from https://github.com/Deadshot0330/agent-system — read CATALOG.json and README.md first, and note the commit SHA you read. Follow the Consumption Fence strictly:
+Train from https://github.com/JesseHoskins/agent-system — read CATALOG.json and README.md first, and note the commit SHA you read. Follow the Consumption Fence strictly:
 1. Start with Tier 1 packages in install/, checking prerequisites and preserving my existing local deviations.
 2. Only adapt Tier 2 skills when I ask for them — strip author-specific names, paths, and examples to fit my setup, and never blind-copy.
 3. Treat Tier 3 files as pattern templates only; do not install them as-is.

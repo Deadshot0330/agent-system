@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "repository": "https://github.com/Deadshot0330/agent-system",
+  "repository": "https://github.com/JesseHoskins/agent-system",
   "categories": [
     {
       "id": "work-and-knowledge",
@@ -18,7 +18,7 @@
       "summary": "Personal market-budgeting workflow for pricing buy lists against verified holdings."
     }
   ],
-  "generated_at": "2026-12-18T09:50:45.723609+00:00",
+  "generated_at": "2026-12-18T10:03:03.742091+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
