@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Clean-room catalog builder: CATALOG.json + README table + dashboard snapshot (metadata only)."""
-import argparse, json, re, sys
+import argparse, hashlib, json, re, sys
 from datetime import datetime, timezone; from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 FIELDS = ("name", "title", "description", "category", "include_in_prompt")
@@ -125,6 +125,13 @@ def main():
                             "<!-- CATALOG:START -->\n" + readme_table(skills) +
                             "\n<!-- CATALOG:END -->", readme, flags=re.S)
     errors += leak_scan({"CATALOG.json": cat_text, "README.md": new_readme})
+    for inst, slug in [("install/swarm-install.md", "swarm"), ("install/gemini-delegation-install.md", "gemini_delegation")]:
+        f = REPO / inst
+        if f.exists() and not args.skills_dir:
+            m = re.search(r"Source-SHA: ([0-9a-f]{12})", f.read_text())
+            cur = hashlib.sha256((REPO / "skills" / slug / "SKILL.md").read_bytes()).hexdigest()[:12]
+            if not m or m.group(1) != cur:
+                errors.append(f"{inst}: stale vs skills/{slug} (regenerate install package)")
     if errors:
         print("VALIDATION FAILED:"); [print(" -", e) for e in errors]; return 1
     if args.check or args.skills_dir:  # snapshot-only: never rewrite repo catalog/README from an external skills dir
