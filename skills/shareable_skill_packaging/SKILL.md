@@ -6,7 +6,7 @@ Use when Jesse wants to author/trim one of his custom skills, or share a skill (
 
 - A skill answers four things: when to use it and when not, the exact workflow/commands, non-obvious pitfalls that waste time or cause harm, and how to verify success. Delete anything that would not change the next agent's behavior.
 - Size: `SKILL.md` ≤100–120 lines; rare procedures/large tables move to `references/*.md` with a one-line pointer, loaded just-in-time. Always-on skills stay ≤100 lines.
-- `description` trigger-first, ≤80 chars (catalog-validated); longer when-to-use goes under the title. Existing Muse category only, never invented. `include_in_prompt: true` only when nothing else triggers it; false when an `AGENTS.md` standing rule is the trigger.
+- `description` trigger-first, ≤160 chars (catalog-validated); longer when-to-use goes under the title. Existing Muse category only, never invented. `include_in_prompt: true` only when nothing else triggers it; false when an `AGENTS.md` standing rule is the trigger.
 - Cut: historical narrative, stale dates/SHAs/PR numbers, resolved incident logs, standard-tool explanations, maintainer-only internals the target agent won't operate.
 - Portability: never hardcode a home path — `~/...` in prose/shell, `"$HOME/..."` quoted, `Path.home()` in Python. No `.venv/`, logs, caches, or runtime state inside skill dirs; document how to recreate instead.
 - Narrowest scope: persona → `SOUL.md`, repo conventions → repo `AGENTS.md`, tool policy → that tool's skill, reusable cross-repo workflow → class-level skill. Split client-usage vs operator-maintenance skills when mixed.

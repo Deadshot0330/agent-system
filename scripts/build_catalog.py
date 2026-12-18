@@ -28,7 +28,7 @@ def scan():
         for f in ("title", "description", "category", "include_in_prompt"):
             if not meta.get(f):
                 flags.append("missing_field"); errors.append(f"{d.name}: missing {f}")
-        if len(meta.get("description", "")) > 80:
+        if len(meta.get("description", "")) > 160:
             flags.append("long_description")
         if always and lines > 100:
             flags.append("always_on_outlier")
