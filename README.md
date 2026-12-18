@@ -13,7 +13,7 @@ Every skill uses a clean `SKILL.md` + `skill.yaml` layout, separates reusable wo
 1. Accept your collaborator invite and create a **private fork** (`<you>/agent-system`).
 2. Connect your Muse GitHub App using **Only select repositories** and choose **your fork only** — never select *All repositories* or `Deadshot0330/agent-system`.
 3. Treat your fork's `main` branch as a read-only mirror. Pull updates with GitHub's **Sync fork** button, and save installed or adapted skills locally in your Muse workspace instead of editing tracked files in your fork.
-4. Check `CHANGELOG.md` (when present) before syncing breaking install, wrapper, or protocol updates.
+4. Check [`CHANGELOG.md`](CHANGELOG.md) before syncing breaking install, wrapper, or protocol updates.
 
 ### 2. Paste the onboarding prompt to your Muse
 
@@ -26,7 +26,7 @@ Read CATALOG.json and README.md in my agent-system fork first. Follow the Consum
 Summarize what you recommend installing first and wait for my approval before saving anything.
 ```
 
-### For AI Agents Browsing This Repo
+## For AI Agents Browsing This Repo
 
 Read [`CATALOG.json`](CATALOG.json) first for a single-file machine-readable index of all categories, skill descriptions, Consumption Fence tiers, prompt flags, and install packages. See [`AGENTS.md`](AGENTS.md) for repo navigation and catalog update rules.
 
@@ -87,21 +87,22 @@ _Personal market-budgeting workflow for pricing buy lists against verified holdi
 ## Repository Structure
 
 ```text
-AGENTS.md                                 # Guide for AI agents browsing or maintaining this repo
-CATALOG.json                              # Auto-generated machine-readable skill index
-README.md                                 # Human catalog (tables auto-synced from skills/)
-docs/                                     # Standing protocol notes (Tier 3 reference)
-install/                                  # Generalized, shareable install packages (Tier 1)
+AGENTS.md          # Repo guide for AI agents
+CATALOG.json       # Generated skill index
+README.md          # Human catalog (auto-synced tables)
+.gitignore
+docs/              # Protocol notes (Tier 3)
+install/           # Install packages (Tier 1)
 rules/
-  └── workspace-rules.md                           # Jesse's personal Muse workspace rules (Tier 3)
+  workspace-rules.md  # Jesse's workspace rules (Tier 3)
 scripts/
-  ├── agy-run.sh                          # Antigravity CLI delegation wrapper
-  └── build_catalog.py                    # Validates metadata, scans for leaks, syncs CATALOG.json & README.md
+  agy-run.sh       # Antigravity delegation wrapper
+  build_catalog.py # Validate, leak-scan, sync catalog
 skills/
-  └── <skill_slug>/
-      ├── SKILL.md                        # Core workflow, guardrails, and verification
-      ├── skill.yaml                      # Muse skill metadata and prompt-loading flag
-      └── references/                     # Optional deep-dive docs loaded just-in-time
+  <skill_slug>/
+    SKILL.md       # Workflow, guardrails, verification
+    skill.yaml     # Metadata + prompt-loading flag
+    references/    # Optional just-in-time deep dives
 ```
 
 ### Excluded on Purpose
