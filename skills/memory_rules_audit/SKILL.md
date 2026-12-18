@@ -5,7 +5,7 @@ description: "Audit memory, rules, and skills for bloat, drift, and tier balance
 
 # Memory & Rules Audit
 
-Use when Jesse asks for a memory/rules/skills audit. The standing rule in `~/AGENTS.md` triggers it; this skill is the procedure. Manual on-demand only — never start an unasked recurring audit. (Existing exception: Weekly Memory & Rules Audit cron, Mondays 08:00 America/New_York, report-only, review 2027-01-07.)
+Use when the user asks for a memory/rules/skills audit. The standing rule in `~/AGENTS.md` triggers it; this skill is the procedure. Manual on-demand only — never start an unasked recurring audit. (Existing exception: Weekly Memory & Rules Audit cron, Mondays 08:00 America/New_York, report-only, review 2027-01-07.)
 
 ## Inventory first
 
@@ -29,7 +29,7 @@ Use when Jesse asks for a memory/rules/skills audit. The standing rule in `~/AGE
 
 ## Propose, then wait
 
-- Output: audit table (item | issue | recommendation | tier) + top 3 highest-impact actions. Group fixes so Jesse can approve all or part. Change nothing before approval.
+- Output: audit table (item | issue | recommendation | tier) + top 3 highest-impact actions. Group fixes so the user can approve all or part. Change nothing before approval.
 - Expiring entries: one refresh after the date passes beats editing twice.
 - Before trimming history, verify it survives retrievably (daily notes, side-chat seed, goal/reference file); if not, propose where it moves first.
 - Forgotten, not trimmed → forget workflow, not manual deletion.
@@ -42,4 +42,4 @@ Use when Jesse asks for a memory/rules/skills audit. The standing rule in `~/AGE
 
 ## Test standard
 
-Jesse can approve from the findings alone; trimmed facts retrievable or explicitly dropped with his OK; no file duplicates another's job; verified sizes/catalog show bloat actually went down.
+the user can approve from the findings alone; trimmed facts retrievable or explicitly dropped with their OK; no file duplicates another's job; verified sizes/catalog show bloat actually went down.

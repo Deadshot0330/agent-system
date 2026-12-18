@@ -5,10 +5,10 @@ Static state moved out of SKILL.md (Neon trim, 2026-12-17). Read when invocation
 ## Accounts & CLI state
 
 - Antigravity CLI at `~/workspace/tools/antigravity/bin/agy` (1.5.30 at install 2026-12-13, auto-updates; installer `~/workspace/tools/antigravity/install.sh`). Just the CLI binary, no GUI. Binary and home directory persist across VM restarts.
-- Signed in as Jesse's Gemini **Pro** account (Google AI Pro · Trial, 6 months from Dec 2026). Heavy research goes to Pro. Jesse's other account has Gemini Plus, backup/home account. Account emails live in memory, not here.
+- Signed in as the user's Gemini **Pro** account (Google AI Pro · Trial, 6 months from Dec 2026). Heavy research goes to Pro. the user's other account has Gemini Plus, backup/home account. Account emails live in memory, not here.
 - Models: `gemini-4-hydrogen-low/medium/high/xhigh` only on trial — no Neon/Carbon/Claude/Orchestrator. Delegation does not pass `--model`; `--effort` controls reasoning effort.
 - Quota: Antigravity's own model-group five-hour + weekly cap tied to Pro, separate from Gemini app chat usage. Check `agy usage` before unusually large runs.
-- Conversation history is local per machine — VM `agy` chats do not sync to Jesse's PC `agy`. Run log is the shared record.
+- Conversation history is local per machine — VM `agy` chats do not sync to the user's PC `agy`. Run log is the shared record.
 - Credentials file-based in-home (`~/.gemini/antigravity-cli/antigravity-oauth-token`, no keyring). Access token ~1h, refreshes via `oauth2.googleapis.com`; refresh timeout ≠ dead sign-in (see SKILL.md failure handling).
 
 ## Wrapper facts (verified reading agy-run.sh, 2026-12-17)
@@ -22,7 +22,7 @@ Static state moved out of SKILL.md (Neon trim, 2026-12-17). Read when invocation
 - Per-run tool grants via `--settings`, never global `permissions.allow`. Never `--dangerously-skip-permissions`. No `--agent` custom agents (~4× quota, Nov 2026 reports).
 - `GODEBUG=http2client=0` opt-in only: `AGY_HTTP2_FALLBACK=1` (single-source tip).
 - Avoid long background commands/dev servers/big recursive searches: CLI 1.5.30 task-log rewrite bug wears disk.
-- No subagent/swarm features unless breadth earns it (HarnessTax: subagents 3.0× cost, no gain Terminal-Bench). `agy /swarm` headless works (verified 2026-12-14) but trivial test cost ~2% weekly / 3% five-hour — ask Jesse first, label it Gemini swarm, reserve for parallel build/audit; deep-research cheaper for research breadth.
+- No subagent/swarm features unless breadth earns it (HarnessTax: subagents 3.0× cost, no gain Terminal-Bench). `agy /swarm` headless works (verified 2026-12-14) but trivial test cost ~2% weekly / 3% five-hour — ask the user first, label it Gemini swarm, reserve for parallel build/audit; deep-research cheaper for research breadth.
 
 ## Raw `agy -p` fallback (wrapper unavailable only)
 

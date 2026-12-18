@@ -62,13 +62,17 @@ def leak_scan(texts):
         for pat in LEAKS:
             if re.search(pat, text):
                 hits.append(f"{label}: leak pattern {pat}")
-    for p in sorted((REPO / "install").glob("*.md")):
+    for p in sorted(REPO.rglob("*")):
+        if not p.is_file() or p.suffix not in (".md", ".yaml", ".json", ".py", ".sh") or "__pycache__" in str(p) or p.name == "build_catalog.py":
+            continue
         text = p.read_text(errors="ignore")
         for pat in LEAKS:
             if re.search(pat, text):
-                hits.append(f"install/{p.name}: leak pattern {pat}")
+                hits.append(f"{p.relative_to(REPO)}: leak pattern {pat}")
         if COORD.search(text):
-            hits.append(f"install/{p.name}: monitor coordinates")
+            hits.append(f"{p.relative_to(REPO)}: monitor coordinates")
+        if "skill_improvement:" in text:
+            hits.append(f"{p.relative_to(REPO)}: skill_improvement block")
     return hits
 def catalog(skills):
     on = [s for s in skills if s["include_in_prompt"]]
@@ -85,7 +89,7 @@ def catalog(skills):
                     "warning_count": sum(len(s["flags"]) for s in skills)},
         "tiers": {"install-ready": "install/ packages, install as directed preserving local deviations",
                   "adapt-only": "skills/ general, adapt to your setup, never blind-copy",
-                  "template-only": "Jesse-specific skills, mine patterns only"},
+                  "template-only": "author-specific skills, mine patterns only"},
         "skills": skills,
     }
 def readme_table(skills):

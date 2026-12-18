@@ -5,7 +5,7 @@ description: "Plan recurring automations with the cheapest mechanism, stop rules
 
 # Automation Guard
 
-Use when Jesse asks for a recurring automation, a watch, or a scheduled check — and whenever setting one up or reviewing the ones that exist. This skill pairs with `project_goal_setup`: a goal can own an automation, and this guard keeps it bounded.
+Use when the user asks for a recurring automation, a watch, or a scheduled check — and whenever setting one up or reviewing the ones that exist. This skill pairs with `project_goal_setup`: a goal can own an automation, and this guard keeps it bounded.
 
 ## Choose the cheapest mechanism first
 
@@ -19,14 +19,14 @@ Use when Jesse asks for a recurring automation, a watch, or a scheduled check �
 - Purpose in one line, owner (goal or tracked item), delivery destination, and cadence with a reason.
 - Cost estimate as runs per week × mechanism: cheap script poll vs. full agent run. Do not invent usage numbers; run count is the proxy unless real usage numbers are available, then check them after the first week.
 - Check existing jobs first (`cron.list`, `hooks.list`) and reuse or update one instead of creating an overlap.
-- Ask Jesse for approval of the purpose, cadence, and cost before creating anything.
+- Ask the user for approval of the purpose, cadence, and cost before creating anything.
 
 ## Expiry and stop conditions
 
 - Every automation gets a stop condition and an expiry or review date before it is created.
 - Goal-tied automations expire when the goal completes. Ongoing automations stay open-ended only with a review date.
 - Recurring schedules have no built-in end date, so expiry is enforced by disabling or removing the job — write that into the job's instructions.
-- Stay silent when nothing changed, unless Jesse asked for a report every run. Report failures, gaps, and rate-limit stops instead of retrying around them; set retry limits and do not retry work that may already have taken effect.
+- Stay silent when nothing changed, unless the user asked for a report every run. Report failures, gaps, and rate-limit stops instead of retrying around them; set retry limits and do not retry work that may already have taken effect.
 
 ## Registry
 

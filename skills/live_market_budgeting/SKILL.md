@@ -77,13 +77,13 @@ Built for Path of Exile 2 trade (exalted/chaos/divine, gold fees, Instant Buyout
 
 - Relax one filter at a time, such as a roll threshold, when the exact variant has no affordable live copies. Show the price drop each relaxation buys so the user chooses the tradeoff.
 
-## Trade workflow (Neon+Sybil, approved 2026-12-18)
+## Trade workflow
 
 Files in `~/workspace/poe2-trade/`: `gear_state.json` (single source: slots/res/floors/holdings/gold, split gear/holdings timestamps), `rates.json` (poe.ninja, 45-min TTL), `fetch_rates.py`, `rank_trade.py`, `listings.json` (per-run, transcribed).
 
-1. Staleness gate: holdings >2h old or Jesse mapped/crafted since → reconfirm counts/gold before searching. Check owned fixes (empty sockets, stashed runes) before trade; only residual gap goes to market.
+1. Staleness gate: holdings >2h old or the user mapped/crafted since → reconfirm counts/gold before searching. Check owned fixes (empty sockets, stashed runes) before trade; only residual gap goes to market.
 2. Refresh rates if stale: `python3 ~/workspace/poe2-trade/fetch_rates.py`. Convert everything to chaos-equiv; unknown currency quarantined, never 1:1; needs-exchange flag + spread when listing currency ≠ holdings.
-3. Server-side prune in Jesse's granted Brave tab: Instant Buyout, mandatory mods, budget cap → matched ≤25 (split by currency if over, never silently truncate).
+3. Server-side prune in the user's granted Brave tab: Instant Buyout, mandatory mods, budget cap → matched ≤25 (split by currency if over, never silently truncate).
 4. Scroll-read ALL matched listings, transcribe to `listings.json` (name/price/currency/gold_fee null if unreadable/life/res/attrs/tags). Report scan coverage N/M; refuse to rank truncated sets unless flagged.
 5. Run `rank_trade.py <budget_chaos>`: hard gates (budget, gold fee vs gold−reserve, post-swap floors), coarse capped points (gap res 1.0/%, overcap 0.25 to +20, life 0.5/pt), Pareto → 3 picks with points breakdown. Echo-check parsed rows.
-6. Pull up Pick #1 in tab, stop; Jesse clicks Trade. Patch `gear_state.json` only after Jesse confirms buy/equip. Gold fee unreadable in DOM = [EST], verify in run.
+6. Pull up Pick #1 in tab, stop; the user clicks Trade. Patch `gear_state.json` only after the user confirms buy/equip. Gold fee unreadable in DOM = [EST], verify in run.

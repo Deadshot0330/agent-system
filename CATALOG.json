@@ -18,20 +18,20 @@
       "summary": "Personal market-budgeting workflow for pricing buy lists against verified holdings."
     }
   ],
-  "generated_at": "2026-12-18T08:58:28.733084+00:00",
+  "generated_at": "2026-12-18T09:50:45.723609+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
     "on_demand": 4,
     "always_on_lines": 578,
     "always_on_listing_est_tokens": 203,
-    "always_on_body_est_tokens": 11224,
+    "always_on_body_est_tokens": 11172,
     "warning_count": 0
   },
   "tiers": {
     "install-ready": "install/ packages, install as directed preserving local deviations",
     "adapt-only": "skills/ general, adapt to your setup, never blind-copy",
-    "template-only": "Jesse-specific skills, mine patterns only"
+    "template-only": "author-specific skills, mine patterns only"
   },
   "skills": [
     {
@@ -45,9 +45,9 @@
       "has_references": false,
       "description": "Review another agent's output for verified facts, gaps, and a clear verdict",
       "lines": 56,
-      "est_tokens": 854,
+      "est_tokens": 863,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T06:39:36.572268+00:00",
+      "last_modified": "2026-12-18T09:50:29.554226+00:00",
       "flags": []
     },
     {
@@ -61,9 +61,9 @@
       "has_references": false,
       "description": "Plan recurring automations with the cheapest mechanism, stop rules, and expiry",
       "lines": 44,
-      "est_tokens": 761,
+      "est_tokens": 764,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T06:39:36.572664+00:00",
+      "last_modified": "2026-12-18T09:50:25.066872+00:00",
       "flags": []
     },
     {
@@ -75,11 +75,11 @@
       "path": "skills/desktop_pc_control/SKILL.md",
       "install_package": null,
       "has_references": false,
-      "description": "Control Jesse's Windows PC for native apps, monitor layouts, and canvas UIs",
+      "description": "Control the user's Windows PC for native apps, monitor layouts, and canvas UIs",
       "lines": 33,
-      "est_tokens": 662,
+      "est_tokens": 657,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T06:39:36.573006+00:00",
+      "last_modified": "2026-12-18T09:50:32.337291+00:00",
       "flags": []
     },
     {
@@ -93,9 +93,9 @@
       "has_references": true,
       "description": "Delegate tasks to Gemini via Antigravity CLI with quota and review gates",
       "lines": 76,
-      "est_tokens": 2087,
+      "est_tokens": 2096,
       "listing_est_tokens": 22,
-      "last_modified": "2026-12-18T06:39:36.575291+00:00",
+      "last_modified": "2026-12-18T09:50:25.066961+00:00",
       "flags": []
     },
     {
@@ -111,7 +111,7 @@
       "lines": 52,
       "est_tokens": 882,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T06:39:36.575767+00:00",
+      "last_modified": "2026-12-18T09:50:25.067086+00:00",
       "flags": []
     },
     {
@@ -125,9 +125,9 @@
       "has_references": false,
       "description": "Price Path of Exile 2 trade buy lists against verified currency holdings",
       "lines": 89,
-      "est_tokens": 1678,
+      "est_tokens": 1673,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T08:41:04.573838+00:00",
+      "last_modified": "2026-12-18T09:50:29.555554+00:00",
       "flags": []
     },
     {
@@ -141,9 +141,9 @@
       "has_references": false,
       "description": "Audit memory, rules, and skills for bloat, drift, and tier balance",
       "lines": 45,
-      "est_tokens": 934,
+      "est_tokens": 937,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T06:39:36.576477+00:00",
+      "last_modified": "2026-12-18T09:50:29.554602+00:00",
       "flags": []
     },
     {
@@ -157,9 +157,9 @@
       "has_references": false,
       "description": "Choose between a project goal and a side chat, then set up the approved option",
       "lines": 59,
-      "est_tokens": 977,
+      "est_tokens": 990,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T06:39:36.576968+00:00",
+      "last_modified": "2026-12-18T09:50:25.067249+00:00",
       "flags": []
     },
     {
@@ -175,7 +175,7 @@
       "lines": 68,
       "est_tokens": 1209,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T06:39:36.579002+00:00",
+      "last_modified": "2026-12-18T09:50:25.067353+00:00",
       "flags": []
     },
     {
@@ -189,9 +189,9 @@
       "has_references": false,
       "description": "Author lean skills and package generalized install guides for sharing",
       "lines": 53,
-      "est_tokens": 1215,
+      "est_tokens": 1219,
       "listing_est_tokens": 24,
-      "last_modified": "2026-12-18T07:11:02.654129+00:00",
+      "last_modified": "2026-12-18T09:50:29.554894+00:00",
       "flags": []
     },
     {
@@ -204,10 +204,10 @@
       "install_package": null,
       "has_references": false,
       "description": "Decide when to split off a side chat, seed it cleanly, and verify handoff",
-      "lines": 63,
-      "est_tokens": 876,
+      "lines": 62,
+      "est_tokens": 852,
       "listing_est_tokens": 0,
-      "last_modified": "2026-12-18T06:39:36.579558+00:00",
+      "last_modified": "2026-12-18T09:50:32.335822+00:00",
       "flags": []
     },
     {
@@ -221,9 +221,9 @@
       "has_references": false,
       "description": "Run parallel Muse subagents with Split/Lens scoping, sizing, and usage logging",
       "lines": 58,
-      "est_tokens": 1434,
+      "est_tokens": 1362,
       "listing_est_tokens": 21,
-      "last_modified": "2026-12-18T06:39:36.579789+00:00",
+      "last_modified": "2026-12-18T09:50:32.336930+00:00",
       "flags": []
     },
     {
@@ -239,7 +239,7 @@
       "lines": 82,
       "est_tokens": 1104,
       "listing_est_tokens": 16,
-      "last_modified": "2026-12-18T06:39:36.580111+00:00",
+      "last_modified": "2026-12-18T09:50:25.067720+00:00",
       "flags": []
     }
   ]

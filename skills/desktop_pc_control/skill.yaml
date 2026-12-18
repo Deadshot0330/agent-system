@@ -1,5 +1,5 @@
 name: desktop_pc_control
 title: Desktop PC Control
-description: Control Jesse's Windows PC for native apps, monitor layouts, and canvas UIs
+description: Control the user's Windows PC for native apps, monitor layouts, and canvas UIs
 category: Work and knowledge
 include_in_prompt: false

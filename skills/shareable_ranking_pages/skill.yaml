@@ -3,25 +3,3 @@ title: Shareable Pages and Handoff Files
 description: Keep shareable pages, recaps, images, and links on one verified version
 category: Creation
 include_in_prompt: true
-skill_improvement:
-  managed: true
-  status: active
-  evidence_handles:
-  - 00f5ab14-007f-4a0f-863d-5f4a5ca12d4d
-  - 546dd7c1-7128-6d32-867b-84fa4f1550c3
-  - afb2a30f-0010-4585-b567-5198cd339f03
-  - 01a255fd-48cf-7eda-a99a-01cd09791c0f
-  - 75d7fb71-f3f9-4fb3-8261-8a81c1d47c89
-  - 5300c247-3ced-49b4-bc4b-cd45a6db3788
-  - 12409b90-01ee-48ac-a27b-88029e0e2602
-  - c7c676ac-dd09-4a7d-b175-e62ea02fd068
-  - e524c635-6250-4407-a0c7-5ab630661383
-  measurement:
-    proxy_metric_id: objective_success_rate
-    success_criterion: In the window, sessions that create or update a shareable ranking or data page complete with zero user or external reviewer caught contradictions between chat, page, image and public link, zero stale public link surprises, and zero must-survive features lost in cleanup passes. If no such session occurs, the result is insufficient evidence rather than success.
-    window_days: 14
-  needs_review: false
-  rationale: 'Repeated version drift across chat, page, image and public link was caught by the user and an external reviewer, not by the agent. The user caught a Pathfinder contradiction (00f5ab14-007f-4a0f-863d-5f4a5ca12d4d) and the assistant admitted a silent reversal (546dd7c1-7128-6d32-867b-84fa4f1550c3). A relayed review showed the image was stale (afb2a30f-0010-4585-b567-5198cd339f03) and the assistant admitted chat, page and image used different versions without reconciliation (01a255fd-48cf-7eda-a99a-01cd09791c0f). A later external review (75d7fb71-f3f9-4fb3-8261-8a81c1d47c89) found label, score and completeness errors, label confusion recurred (5300c247-3ced-49b4-bc4b-cd45a6db3788), the public link served an old site (12409b90-01ee-48ac-a27b-88029e0e2602), a mobile cleanup removed essential copy controls (c7c676ac-dd09-4a7d-b175-e62ea02fd068), and source images held data first claimed missing (e524c635-6250-4407-a0c7-5ab630661383). No existing system skill covers this workflow, and the documents skill covers file formats rather than shareable ranking pages. This skill turns the repeated corrections into an operational checklist: freeze one canonical version, read sources completely, protect must-survive features during cleanup, and verify chat, page and public link state before delivery. Cron runs all succeeded and the 30 tool failures show no single recurring mechanism with usable detail, so no other proposal is made.'
-  review_after: 2026-12-22T16:59:41.303316+00:00
-  reviewed_at: 2026-12-08T16:59:41.303316+00:00
-  run_id: sirun_6f4899b2808d4e19b357091a98b7127f

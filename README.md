@@ -1,6 +1,6 @@
 # Agent System
 
-Custom Muse skills, working rules, and install packages for Sybil, Jesse's Muse agent. 13 skills (9 always-on listings, 4 on-demand), indexed in [`CATALOG.json`](CATALOG.json) for agents and humans alike.
+Custom Muse skills and install packages, maintained by Jesse Hoskins. 13 skills (9 always-on listings, 4 on-demand), indexed in [`CATALOG.json`](CATALOG.json).
 
 **Agents:** read [`CATALOG.json`](CATALOG.json) first, then [`AGENTS.md`](AGENTS.md). Load only the `SKILL.md` you need.
 
@@ -13,7 +13,7 @@ Point your Muse at this repo. No fork, no clone — it reads the catalog, follow
 ```text
 Train from https://github.com/Deadshot0330/agent-system — read CATALOG.json and README.md first, and note the commit SHA you read. Follow the Consumption Fence strictly:
 1. Start with Tier 1 packages in install/, checking prerequisites and preserving my existing local deviations.
-2. Only adapt Tier 2 skills when I ask for them — strip Jesse-specific names, paths, and examples to fit my setup, and never blind-copy.
+2. Only adapt Tier 2 skills when I ask for them — strip author-specific names, paths, and examples to fit my setup, and never blind-copy.
 3. Treat Tier 3 files as pattern templates only; do not install them as-is.
 Check CHANGELOG.md for breaking changes since the SHA I last trained from. Summarize what you recommend installing first and wait for my approval before saving anything.
 ```
@@ -24,7 +24,7 @@ Check CHANGELOG.md for breaking changes since the SHA I last trained from. Summa
 
 | Tier | Scope | Rule |
 |---|---|---|
-| **1 — Install-Ready** | [`install/`](install/) (3 packages) | Install via each file's prompt; check prerequisites; preserve local deviations. |
+| **1 — Install-Ready** | [`install/`](install/) (5 packages) | Install via each file's prompt; check prerequisites; preserve local deviations. |
 | **2 — Adapt-Only** | General skills in [`skills/`](skills/) | Adapt to your setup, names, and tools. Never blind-copy. |
 | **3 — Template-Only** | Personal skills (e.g. `desktop_pc_control`, `live_market_budgeting`) | Mine patterns only. Do not install as-is. |
 
@@ -41,7 +41,7 @@ _Core workflows for delegation, parallel subagents, reviews, workspace organizat
 |---|---|---|
 | [`agent_output_review`](skills/agent_output_review/SKILL.md) | Review another agent's output for verified facts, gaps, and a clear verdict | Adapt-only |
 | [`automation_guard`](skills/automation_guard/SKILL.md) | Plan recurring automations with the cheapest mechanism, stop rules, and expiry | [Install package](install/automation-guard-install.md) |
-| [`desktop_pc_control`](skills/desktop_pc_control/SKILL.md) | Control Jesse's Windows PC for native apps, monitor layouts, and canvas UIs | Template-only |
+| [`desktop_pc_control`](skills/desktop_pc_control/SKILL.md) | Control the user's Windows PC for native apps, monitor layouts, and canvas UIs | Template-only |
 | [`gemini_delegation`](skills/gemini_delegation/SKILL.md) | Delegate tasks to Gemini via Antigravity CLI with quota and review gates | [Install package](install/gemini-delegation-install.md) |
 | [`hands_off_approval_preflight`](skills/hands_off_approval_preflight/SKILL.md) | Verify the real approval path before promising unattended actions | Adapt-only |
 | [`memory_rules_audit`](skills/memory_rules_audit/SKILL.md) | Audit memory, rules, and skills for bloat, drift, and tier balance | [Install package](install/memory-rules-audit-install.md) |
@@ -80,7 +80,7 @@ LICENSE              # MIT
 README.md            # This catalog (tables auto-synced)
 dashboard/           # Read-only skill dashboard kit
 install/             # Install packages (Tier 1)
-  workspace-rules.md # Jesse's workspace rules (Tier 3)
+  agent-rules-snippet.md # Standing-rule lines for AGENTS.md
 scripts/
   agy-run.sh         # Antigravity delegation wrapper
   build_catalog.py   # Validate, leak-scan, sync catalog
@@ -97,9 +97,9 @@ Not included: memory/identity files, credentials or sessions, logs, Space code, 
 
 ## Dashboard
 
-[`dashboard/`](dashboard/) bundles a lean kit to build your own read-only skill Prompt-Budget & Outlier Radar Space from your snapshot.
+[`dashboard/`](dashboard/) contains a kit to build your own read-only skill dashboard Space from your snapshot.
 
-## Maintaining (Jesse / Sybil)
+## Maintaining
 
 Live workspace first, verified, then mirrored here. After skill edits:
 
@@ -113,4 +113,4 @@ Restore: copy `skills/*` to `~/workspace/custom-skills/`, `scripts/agy-run.sh` t
 
 ---
 
-MIT © Jesse Hoskins. Adapt freely; attribution appreciated.
+MIT © Jesse Hoskins.

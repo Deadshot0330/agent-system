@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# agy delegation wrapper (2026-12-14, Jesse-approved plan + Grok notes)
+# agy delegation wrapper
 # Usage: agy-run.sh <brief-file> [effort] [timeout] [conversation_id] [settings-json]
 # Brief file must contain Goal / Context / Constraints / Deliverable sections.
 # Defaults: effort medium, timeout 15m, plan mode + sandbox, JSON output.

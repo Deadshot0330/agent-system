@@ -2,7 +2,7 @@
 
 Guidance for AI agents browsing, adapting from, or maintaining this repository.
 
-> **Note:** This file is the **repository guide**, not Jesse's personal workspace rules (those stay local, unpublished).
+> **Note:** This file is the **repository guide**, not the author's personal workspace rules (those stay local, unpublished).
 
 ## Fast Discovery
 
@@ -15,7 +15,7 @@ Read [`CATALOG.json`](CATALOG.json) first. One file lists every skill's slug, ca
 - **Tier 2 (general `skills/`):** Adapt to your user's setup, names, and tools; never blind-copy.
 - **Tier 3 (personal skills):** Mine patterns only; do not install as-is.
 
-## Updating Skills & Catalog (Jesse / Sybil Only)
+## Updating Skills & Catalog (the author / your agent Only)
 
 1. Author and verify changes in `~/workspace/custom-skills/<skill_slug>/` first (`SKILL.md` + `skill.yaml`, moving rare reference details to `references/`).
 2. Keep `skill.yaml` descriptions natural, active-verb English with clean punctuation (target 50–80 chars, hard warning at 160 chars). Keep `SKILL.md` focused and lean (≤100 lines when `include_in_prompt: true`, ≤120 lines overall).
