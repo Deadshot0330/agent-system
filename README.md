@@ -40,7 +40,7 @@ Read [`CATALOG.json`](CATALOG.json) first for a single-file machine-readable ind
 |---|---|---|
 | **Tier 1 — Install-Ready** | [`install/`](install/) (3 packages) | Install using each file's built-in prompt, check prerequisites, and preserve local deviations. |
 | **Tier 2 — Adapt-Only** | General skills in [`skills/`](skills/) | Read and adapt to your own setup, names, and tools. Never blind-copy. |
-| **Tier 3 — Template-Only** | [`rules/AGENTS.md`](rules/AGENTS.md), [`docs/protocols.md`](docs/protocols.md), and personal skills | Mine patterns only. Do not install as-is (contains personal rules, workflows, or monitor coordinates). |
+| **Tier 3 — Template-Only** | [`rules/workspace-rules.md`](rules/workspace-rules.md), [`docs/protocols.md`](docs/protocols.md), and personal skills | Mine patterns only. Do not install as-is (contains personal rules, workflows, or monitor coordinates). |
 
 ---
 
@@ -93,7 +93,7 @@ README.md                                 # Human catalog (tables auto-synced fr
 docs/                                     # Standing protocol notes (Tier 3 reference)
 install/                                  # Generalized, shareable install packages (Tier 1)
 rules/
-  └── AGENTS.md                           # Jesse's personal Muse workspace rules (Tier 3)
+  └── workspace-rules.md                           # Jesse's personal Muse workspace rules (Tier 3)
 scripts/
   ├── agy-run.sh                          # Antigravity CLI delegation wrapper
   └── build_catalog.py                    # Validates metadata, scans for leaks, syncs CATALOG.json & README.md
@@ -130,6 +130,6 @@ Pass `--snapshot-out <path>` to also refresh the local Muse Space dashboard snap
 ## Restore Steps (Jesse / Sybil Only)
 
 1. Copy `skills/*` into `~/workspace/custom-skills/` in the Muse VM.
-2. Review `rules/AGENTS.md` and copy it to `~/AGENTS.md`.
+2. Review `rules/workspace-rules.md` and copy it to `~/AGENTS.md`.
 3. Copy `scripts/agy-run.sh` to `~/workspace/tools/antigravity/` and mark it executable (`agy` CLI must be installed and signed in separately).
 4. Verify every skill is discoverable and confirm `include_in_prompt` flags in each `skill.yaml`.
