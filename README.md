@@ -1,6 +1,6 @@
 # Agent System
 
-Custom Muse skills and install packages, maintained by Jesse Hoskins. 13 skills (9 always-on listings, 4 on-demand), indexed in [`CATALOG.json`](CATALOG.json).
+Custom Muse skills and install packages, maintained by Deadshot. 13 skills (9 always-on listings, 4 on-demand), indexed in [`CATALOG.json`](CATALOG.json).
 
 **Agents:** read [`CATALOG.json`](CATALOG.json) first, then [`AGENTS.md`](AGENTS.md). Load only the `SKILL.md` you need.
 
@@ -113,4 +113,4 @@ Restore: copy `skills/*` to `~/workspace/custom-skills/`, `scripts/agy-run.sh` t
 
 ---
 
-MIT © Jesse Hoskins.
+MIT © Deadshot.
