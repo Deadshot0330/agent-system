@@ -1,5 +1,3 @@
-# AGENTS.md
-
 Working rules and lessons for this workspace. Durable facts about Jesse go in `~/MEMORY.md` and `~/USER.md`; personality in `~/SOUL.md`.
 
 ## Conventions
