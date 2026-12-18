@@ -65,7 +65,7 @@ _Personal market-budgeting workflow for pricing buy lists against verified holdi
 
 | Skill | When to use | Tier / Install |
 |---|---|---|
-| [`live_market_budgeting`](skills/live_market_budgeting/SKILL.md) | Price buy lists against verified holdings in live player markets | Template-only |
+| [`live_market_budgeting`](skills/live_market_budgeting/SKILL.md) | Price Path of Exile 2 trade buy lists against verified currency holdings | Template-only |
 <!-- CATALOG:END -->
 
 ---

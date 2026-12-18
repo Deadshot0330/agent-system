@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T06:39:42.159471+00:00",
+  "generated_at": "2026-12-18T07:01:37.134320+00:00",
   "summary": {
     "total": 13,
     "always_on": 9,
     "on_demand": 4,
-    "always_on_lines": 549,
-    "always_on_listing_est_tokens": 201,
-    "always_on_body_est_tokens": 10431,
+    "always_on_lines": 551,
+    "always_on_listing_est_tokens": 203,
+    "always_on_body_est_tokens": 10486,
     "warning_count": 0
   },
   "skills": [
@@ -73,13 +73,13 @@
     {
       "slug": "live_market_budgeting",
       "title": "Live Market Budgeting",
-      "description": "Price buy lists against verified holdings in live player markets",
+      "description": "Price Path of Exile 2 trade buy lists against verified currency holdings",
       "category": "Shopping",
       "include_in_prompt": true,
-      "line_count": 60,
-      "body_est_tokens": 891,
-      "listing_est_tokens": 22,
-      "last_modified": "2026-12-18T06:39:36.576107+00:00",
+      "line_count": 62,
+      "body_est_tokens": 946,
+      "listing_est_tokens": 24,
+      "last_modified": "2026-12-18T07:01:34.856527+00:00",
       "flags": []
     },
     {

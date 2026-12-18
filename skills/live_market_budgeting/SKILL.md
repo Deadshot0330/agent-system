@@ -1,9 +1,11 @@
 ---
 name: live_market_budgeting
-description: "Price buy lists against verified holdings in live player markets"
+description: "Price Path of Exile 2 trade buy lists against verified currency holdings"
 ---
 
 # Live Market Budgeting
+
+Built for Path of Exile 2 trade (exalted/chaos/divine, gold fees, Instant Buyout) — not general marketing or retail shopping. The budgeting rules generalize to any live player market, but PoE2 is the home case.
 
 ## Verify holdings before pricing the plan
 
